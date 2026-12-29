@@ -1,0 +1,1441 @@
+Region,Date,Frequency,Estimated Unemployment Rate (%),Estimated Employed (Millions),Estimated Labour Participation Rate (%),Area
+Haryana,2019-01-01,Monthly,19.94,5.7,36.24,Urban
+Haryana,2019-01-01,Monthly,17.73,9.06,38.57,Rural
+Rajasthan,2019-01-01,Monthly,15.44,5.91,37.33,Urban
+Rajasthan,2019-01-01,Monthly,11.46,11.65,42.82,Rural
+Bihar,2019-01-01,Monthly,13.97,6.53,39.49,Urban
+Bihar,2019-01-01,Monthly,10.05,11.01,42.05,Rural
+Jharkhand,2019-01-01,Monthly,13.97,6.02,37.73,Urban
+Jharkhand,2019-01-01,Monthly,9.35,11.73,43.33,Rural
+Delhi,2019-01-01,Monthly,11.23,6.39,37.27,Urban
+Delhi,2019-01-01,Monthly,9.2,11.62,42.12,Rural
+Uttar Pradesh,2019-01-01,Monthly,11.86,5.97,37.19,Urban
+Uttar Pradesh,2019-01-01,Monthly,5.7,12.4,42.42,Rural
+Maharashtra,2019-01-01,Monthly,7.17,6.07,36.54,Urban
+Maharashtra,2019-01-01,Monthly,5.12,12.32,42.61,Rural
+Tamil Nadu,2019-01-01,Monthly,6.17,6.75,38.15,Urban
+Tamil Nadu,2019-01-01,Monthly,4.24,12.38,42.81,Rural
+Karnataka,2019-01-01,Monthly,6.75,6.73,37.9,Urban
+Karnataka,2019-01-01,Monthly,3.79,11.23,39.31,Rural
+Gujarat,2019-01-01,Monthly,4.68,6.49,36.84,Urban
+Gujarat,2019-01-01,Monthly,3.94,11.92,40.2,Rural
+Kerala,2019-01-01,Monthly,8.55,6.45,37.3,Urban
+Kerala,2019-01-01,Monthly,8.14,12.01,42.57,Rural
+West Bengal,2019-01-01,Monthly,8.22,6.69,37.11,Urban
+West Bengal,2019-01-01,Monthly,5.49,10.83,39.59,Rural
+Haryana,2019-02-01,Monthly,19.29,5.88,38.55,Urban
+Haryana,2019-02-01,Monthly,18.16,10.09,40.86,Rural
+Rajasthan,2019-02-01,Monthly,16.69,5.99,37.34,Urban
+Rajasthan,2019-02-01,Monthly,12.37,10.63,40.96,Rural
+Bihar,2019-02-01,Monthly,13.28,6.1,38.53,Urban
+Bihar,2019-02-01,Monthly,11.71,11.34,42.22,Rural
+Jharkhand,2019-02-01,Monthly,14.43,5.89,37.65,Urban
+Jharkhand,2019-02-01,Monthly,10.71,9.93,38.97,Rural
+Delhi,2019-02-01,Monthly,10.95,6.2,36.3,Urban
+Delhi,2019-02-01,Monthly,8.5,11.69,40.93,Rural
+Uttar Pradesh,2019-02-01,Monthly,9.81,6.25,38.91,Urban
+Uttar Pradesh,2019-02-01,Monthly,7.07,11.05,40.07,Rural
+Maharashtra,2019-02-01,Monthly,8.92,6.16,35.21,Urban
+Maharashtra,2019-02-01,Monthly,5.36,11.02,40.61,Rural
+Tamil Nadu,2019-02-01,Monthly,7.68,6.49,37.01,Urban
+Tamil Nadu,2019-02-01,Monthly,4.72,12.46,43.9,Rural
+Karnataka,2019-02-01,Monthly,5.57,6.82,38.07,Urban
+Karnataka,2019-02-01,Monthly,5.3,12.27,42.75,Rural
+Gujarat,2019-02-01,Monthly,7.51,6.02,36.02,Urban
+Gujarat,2019-02-01,Monthly,1.98,11.55,40.92,Rural
+Kerala,2019-02-01,Monthly,11.8,5.68,37.47,Urban
+Kerala,2019-02-01,Monthly,7.08,11.99,41.97,Rural
+West Bengal,2019-02-01,Monthly,11.5,7.14,42.17,Urban
+West Bengal,2019-02-01,Monthly,5.31,10.97,38.3,Rural
+Haryana,2019-03-01,Monthly,20.11,5.35,37.18,Urban
+Haryana,2019-03-01,Monthly,17.95,10.66,43.1,Rural
+Rajasthan,2019-03-01,Monthly,16.53,5.09,36.25,Urban
+Rajasthan,2019-03-01,Monthly,13.27,11.4,41.42,Rural
+Bihar,2019-03-01,Monthly,15.44,6.05,39.27,Urban
+Bihar,2019-03-01,Monthly,11.1,10.43,40.05,Rural
+Jharkhand,2019-03-01,Monthly,16.74,6.0,36.57,Urban
+Jharkhand,2019-03-01,Monthly,10.51,11.65,42.9,Rural
+Delhi,2019-03-01,Monthly,12.93,5.93,37.74,Urban
+Delhi,2019-03-01,Monthly,10.69,10.51,40.82,Rural
+Uttar Pradesh,2019-03-01,Monthly,9.49,7.01,38.06,Urban
+Uttar Pradesh,2019-03-01,Monthly,8.18,11.48,41.32,Rural
+Maharashtra,2019-03-01,Monthly,10.14,6.28,38.13,Urban
+Maharashtra,2019-03-01,Monthly,7.02,12.29,42.14,Rural
+Tamil Nadu,2019-03-01,Monthly,8.5,5.69,35.96,Urban
+Tamil Nadu,2019-03-01,Monthly,7.22,12.21,44.09,Rural
+Karnataka,2019-03-01,Monthly,6.98,6.59,39.99,Urban
+Karnataka,2019-03-01,Monthly,3.52,12.15,42.46,Rural
+Gujarat,2019-03-01,Monthly,6.59,6.7,37.55,Urban
+Gujarat,2019-03-01,Monthly,5.25,12.06,41.64,Rural
+Kerala,2019-03-01,Monthly,9.54,6.1,37.73,Urban
+Kerala,2019-03-01,Monthly,7.56,11.03,40.18,Rural
+West Bengal,2019-03-01,Monthly,11.01,5.99,35.81,Urban
+West Bengal,2019-03-01,Monthly,6.57,11.85,41.01,Rural
+Haryana,2019-04-01,Monthly,22.1,5.76,39.81,Urban
+Haryana,2019-04-01,Monthly,17.85,10.23,41.16,Rural
+Rajasthan,2019-04-01,Monthly,17.41,5.63,36.17,Urban
+Rajasthan,2019-04-01,Monthly,14.56,12.26,45.28,Rural
+Bihar,2019-04-01,Monthly,14.87,5.45,37.37,Urban
+Bihar,2019-04-01,Monthly,12.26,11.47,41.97,Rural
+Jharkhand,2019-04-01,Monthly,14.11,5.18,36.82,Urban
+Jharkhand,2019-04-01,Monthly,11.83,10.37,39.91,Rural
+Delhi,2019-04-01,Monthly,12.65,5.55,37.66,Urban
+Delhi,2019-04-01,Monthly,9.1,11.74,44.69,Rural
+Uttar Pradesh,2019-04-01,Monthly,10.21,7.84,40.56,Urban
+Uttar Pradesh,2019-04-01,Monthly,7.22,11.52,40.95,Rural
+Maharashtra,2019-04-01,Monthly,11.11,5.97,36.32,Urban
+Maharashtra,2019-04-01,Monthly,7.17,11.61,42.15,Rural
+Tamil Nadu,2019-04-01,Monthly,8.67,6.04,35.74,Urban
+Tamil Nadu,2019-04-01,Monthly,5.62,11.65,41.85,Rural
+Karnataka,2019-04-01,Monthly,8.43,6.81,39.32,Urban
+Karnataka,2019-04-01,Monthly,5.4,11.8,41.58,Rural
+Gujarat,2019-04-01,Monthly,6.32,6.69,38.27,Urban
+Gujarat,2019-04-01,Monthly,6.51,12.44,43.86,Rural
+Kerala,2019-04-01,Monthly,11.47,6.41,36.13,Urban
+Kerala,2019-04-01,Monthly,9.7,10.83,42.22,Rural
+West Bengal,2019-04-01,Monthly,11.53,5.99,38.48,Urban
+West Bengal,2019-04-01,Monthly,7.09,11.7,41.9,Rural
+Haryana,2019-05-01,Monthly,21.38,5.46,37.64,Urban
+Haryana,2019-05-01,Monthly,18.97,9.73,43.71,Rural
+Rajasthan,2019-05-01,Monthly,17.14,6.02,38.06,Urban
+Rajasthan,2019-05-01,Monthly,14.09,10.13,38.86,Rural
+Bihar,2019-05-01,Monthly,17.9,5.77,35.5,Urban
+Bihar,2019-05-01,Monthly,12.74,10.47,41.41,Rural
+Jharkhand,2019-05-01,Monthly,14.73,6.56,39.75,Urban
+Jharkhand,2019-05-01,Monthly,14.11,11.3,43.27,Rural
+Delhi,2019-05-01,Monthly,15.72,6.37,38.46,Urban
+Delhi,2019-05-01,Monthly,10.57,10.92,41.6,Rural
+Uttar Pradesh,2019-05-01,Monthly,12.69,6.17,36.03,Urban
+Uttar Pradesh,2019-05-01,Monthly,8.49,12.14,43.26,Rural
+Maharashtra,2019-05-01,Monthly,11.4,5.91,38.9,Urban
+Maharashtra,2019-05-01,Monthly,6.43,10.98,39.74,Rural
+Tamil Nadu,2019-05-01,Monthly,10.66,6.25,38.76,Urban
+Tamil Nadu,2019-05-01,Monthly,4.98,11.42,41.55,Rural
+Karnataka,2019-05-01,Monthly,7.36,7.05,38.27,Urban
+Karnataka,2019-05-01,Monthly,5.87,10.86,38.06,Rural
+Gujarat,2019-05-01,Monthly,7.38,7.24,38.42,Urban
+Gujarat,2019-05-01,Monthly,2.13,12.13,40.61,Rural
+Kerala,2019-05-01,Monthly,10.76,6.82,40.01,Urban
+Kerala,2019-05-01,Monthly,10.53,11.19,40.64,Rural
+West Bengal,2019-05-01,Monthly,11.88,6.39,38.15,Urban
+West Bengal,2019-05-01,Monthly,8.1,11.03,40.2,Rural
+Haryana,2019-06-01,Monthly,21.34,6.01,38.38,Urban
+Haryana,2019-06-01,Monthly,17.45,10.75,41.31,Rural
+Rajasthan,2019-06-01,Monthly,16.39,5.8,36.57,Urban
+Rajasthan,2019-06-01,Monthly,15.24,11.02,41.52,Rural
+Bihar,2019-06-01,Monthly,16.75,6.29,39.06,Urban
+Bihar,2019-06-01,Monthly,15.47,9.74,41.19,Rural
+Jharkhand,2019-06-01,Monthly,16.68,5.84,37.11,Urban
+Jharkhand,2019-06-01,Monthly,13.45,9.71,39.1,Rural
+Delhi,2019-06-01,Monthly,11.85,6.2,36.61,Urban
+Delhi,2019-06-01,Monthly,11.29,10.66,41.91,Rural
+Uttar Pradesh,2019-06-01,Monthly,8.87,6.31,37.88,Urban
+Uttar Pradesh,2019-06-01,Monthly,9.02,11.66,42.55,Rural
+Maharashtra,2019-06-01,Monthly,10.05,6.62,38.14,Urban
+Maharashtra,2019-06-01,Monthly,5.54,11.75,41.23,Rural
+Tamil Nadu,2019-06-01,Monthly,9.72,6.48,37.21,Urban
+Tamil Nadu,2019-06-01,Monthly,5.62,11.99,41.32,Rural
+Karnataka,2019-06-01,Monthly,5.72,5.82,35.86,Urban
+Karnataka,2019-06-01,Monthly,2.45,12.11,40.48,Rural
+Gujarat,2019-06-01,Monthly,6.8,7.04,38.1,Urban
+Gujarat,2019-06-01,Monthly,5.67,12.19,41.4,Rural
+Kerala,2019-06-01,Monthly,12.41,5.79,36.54,Urban
+Kerala,2019-06-01,Monthly,7.78,10.99,40.17,Rural
+West Bengal,2019-06-01,Monthly,11.4,6.22,40.38,Urban
+West Bengal,2019-06-01,Monthly,8.04,11.18,39.94,Rural
+Haryana,2019-07-01,Monthly,20.86,5.53,35.05,Urban
+Haryana,2019-07-01,Monthly,17.43,9.71,40.7,Rural
+Rajasthan,2019-07-01,Monthly,15.98,5.99,38.44,Urban
+Rajasthan,2019-07-01,Monthly,14.16,11.29,42.04,Rural
+Bihar,2019-07-01,Monthly,14.92,6.05,35.58,Urban
+Bihar,2019-07-01,Monthly,12.04,11.53,43.17,Rural
+Jharkhand,2019-07-01,Monthly,14.26,6.84,38.32,Urban
+Jharkhand,2019-07-01,Monthly,13.78,10.82,41.6,Rural
+Delhi,2019-07-01,Monthly,14.28,5.99,36.53,Urban
+Delhi,2019-07-01,Monthly,10.17,11.02,41.97,Rural
+Uttar Pradesh,2019-07-01,Monthly,9.15,5.52,34.69,Urban
+Uttar Pradesh,2019-07-01,Monthly,7.5,12.07,41.06,Rural
+Maharashtra,2019-07-01,Monthly,9.92,6.26,36.36,Urban
+Maharashtra,2019-07-01,Monthly,5.35,11.73,41.07,Rural
+Tamil Nadu,2019-07-01,Monthly,8.98,6.74,37.29,Urban
+Tamil Nadu,2019-07-01,Monthly,4.14,12.85,41.51,Rural
+Karnataka,2019-07-01,Monthly,7.65,6.95,39.95,Urban
+Karnataka,2019-07-01,Monthly,5.14,11.73,41.41,Rural
+Gujarat,2019-07-01,Monthly,5.74,6.5,38.45,Urban
+Gujarat,2019-07-01,Monthly,4.43,12.49,43.13,Rural
+Kerala,2019-07-01,Monthly,11.49,6.28,38.48,Urban
+Kerala,2019-07-01,Monthly,9.93,10.35,38.75,Rural
+West Bengal,2019-07-01,Monthly,7.81,6.62,35.56,Urban
+West Bengal,2019-07-01,Monthly,8.08,10.62,40.42,Rural
+Haryana,2019-08-01,Monthly,17.04,6.6,36.98,Urban
+Haryana,2019-08-01,Monthly,17.88,10.18,40.66,Rural
+Rajasthan,2019-08-01,Monthly,14.28,6.04,37.35,Urban
+Rajasthan,2019-08-01,Monthly,13.01,11.26,42.69,Rural
+Bihar,2019-08-01,Monthly,15.34,6.15,36.77,Urban
+Bihar,2019-08-01,Monthly,13.49,10.08,40.04,Rural
+Jharkhand,2019-08-01,Monthly,15.17,6.46,37.51,Urban
+Jharkhand,2019-08-01,Monthly,10.31,11.8,43.68,Rural
+Delhi,2019-08-01,Monthly,12.68,6.45,40.15,Urban
+Delhi,2019-08-01,Monthly,8.46,11.37,40.83,Rural
+Uttar Pradesh,2019-08-01,Monthly,8.48,6.46,38.76,Urban
+Uttar Pradesh,2019-08-01,Monthly,8.56,10.12,37.91,Rural
+Maharashtra,2019-08-01,Monthly,6.14,6.52,36.56,Urban
+Maharashtra,2019-08-01,Monthly,4.9,11.68,41.12,Rural
+Tamil Nadu,2019-08-01,Monthly,7.82,6.52,36.29,Urban
+Tamil Nadu,2019-08-01,Monthly,5.43,12.13,42.08,Rural
+Karnataka,2019-08-01,Monthly,7.03,7.09,40.85,Urban
+Karnataka,2019-08-01,Monthly,3.46,11.33,40.37,Rural
+Gujarat,2019-08-01,Monthly,4.53,6.5,36.47,Urban
+Gujarat,2019-08-01,Monthly,3.37,11.79,41.58,Rural
+Kerala,2019-08-01,Monthly,12.09,6.36,38.91,Urban
+Kerala,2019-08-01,Monthly,7.48,11.81,42.32,Rural
+West Bengal,2019-08-01,Monthly,7.71,6.62,37.7,Urban
+West Bengal,2019-08-01,Monthly,5.41,11.35,41.78,Rural
+Haryana,2019-09-01,Monthly,21.07,5.78,39.67,Urban
+Haryana,2019-09-01,Monthly,17.1,9.02,37.89,Rural
+Rajasthan,2019-09-01,Monthly,14.98,6.02,36.19,Urban
+Rajasthan,2019-09-01,Monthly,14.6,9.89,39.74,Rural
+Bihar,2019-09-01,Monthly,14.16,6.05,40.22,Urban
+Bihar,2019-09-01,Monthly,11.27,11.2,44.23,Rural
+Jharkhand,2019-09-01,Monthly,11.59,5.98,37.16,Urban
+Jharkhand,2019-09-01,Monthly,10.99,10.56,41.86,Rural
+Delhi,2019-09-01,Monthly,12.27,6.52,36.93,Urban
+Delhi,2019-09-01,Monthly,8.11,11.37,40.55,Rural
+Uttar Pradesh,2019-09-01,Monthly,10.34,5.88,38.47,Urban
+Uttar Pradesh,2019-09-01,Monthly,7.19,11.2,39.95,Rural
+Maharashtra,2019-09-01,Monthly,5.73,6.52,38.47,Urban
+Maharashtra,2019-09-01,Monthly,2.99,12.47,42.57,Rural
+Tamil Nadu,2019-09-01,Monthly,6.22,6.87,39.98,Urban
+Tamil Nadu,2019-09-01,Monthly,4.04,11.85,41.9,Rural
+Karnataka,2019-09-01,Monthly,6.52,6.34,37.0,Urban
+Karnataka,2019-09-01,Monthly,4.6,10.59,39.94,Rural
+Gujarat,2019-09-01,Monthly,6.97,7.12,41.62,Urban
+Gujarat,2019-09-01,Monthly,1.2,12.06,41.03,Rural
+Kerala,2019-09-01,Monthly,10.19,6.29,36.13,Urban
+Kerala,2019-09-01,Monthly,8.08,11.07,39.26,Rural
+West Bengal,2019-09-01,Monthly,10.86,6.24,38.06,Urban
+West Bengal,2019-09-01,Monthly,5.54,11.42,42.42,Rural
+Haryana,2019-10-01,Monthly,19.27,6.28,37.21,Urban
+Haryana,2019-10-01,Monthly,16.0,10.7,44.0,Rural
+Rajasthan,2019-10-01,Monthly,15.43,5.77,38.28,Urban
+Rajasthan,2019-10-01,Monthly,12.08,11.31,43.32,Rural
+Bihar,2019-10-01,Monthly,11.53,5.95,37.77,Urban
+Bihar,2019-10-01,Monthly,10.11,10.56,41.38,Rural
+Jharkhand,2019-10-01,Monthly,10.71,6.27,38.52,Urban
+Jharkhand,2019-10-01,Monthly,6.77,12.03,42.68,Rural
+Delhi,2019-10-01,Monthly,10.4,6.31,35.82,Urban
+Delhi,2019-10-01,Monthly,8.67,12.5,45.07,Rural
+Uttar Pradesh,2019-10-01,Monthly,9.41,6.66,37.55,Urban
+Uttar Pradesh,2019-10-01,Monthly,6.78,11.95,43.38,Rural
+Maharashtra,2019-10-01,Monthly,6.31,6.79,37.08,Urban
+Maharashtra,2019-10-01,Monthly,5.54,11.42,40.81,Rural
+Tamil Nadu,2019-10-01,Monthly,6.73,6.88,37.43,Urban
+Tamil Nadu,2019-10-01,Monthly,1.2,11.66,40.26,Rural
+Karnataka,2019-10-01,Monthly,2.94,6.3,36.35,Urban
+Karnataka,2019-10-01,Monthly,2.37,12.56,43.17,Rural
+Gujarat,2019-10-01,Monthly,3.55,7.19,37.71,Urban
+Gujarat,2019-10-01,Monthly,1.2,12.09,40.13,Rural
+Kerala,2019-10-01,Monthly,9.64,6.56,38.77,Urban
+Kerala,2019-10-01,Monthly,7.76,11.05,39.95,Rural
+West Bengal,2019-10-01,Monthly,7.86,5.67,35.98,Urban
+West Bengal,2019-10-01,Monthly,5.94,11.2,40.97,Rural
+Haryana,2019-11-01,Monthly,18.79,5.21,39.49,Urban
+Haryana,2019-11-01,Monthly,14.35,10.82,40.12,Rural
+Rajasthan,2019-11-01,Monthly,14.91,5.82,38.95,Urban
+Rajasthan,2019-11-01,Monthly,10.47,11.35,42.17,Rural
+Bihar,2019-11-01,Monthly,13.8,6.16,37.52,Urban
+Bihar,2019-11-01,Monthly,10.47,11.74,42.67,Rural
+Jharkhand,2019-11-01,Monthly,10.52,6.13,34.43,Urban
+Jharkhand,2019-11-01,Monthly,10.71,10.06,39.97,Rural
+Delhi,2019-11-01,Monthly,11.11,7.16,39.2,Urban
+Delhi,2019-11-01,Monthly,8.67,10.91,40.94,Rural
+Uttar Pradesh,2019-11-01,Monthly,8.81,6.03,37.35,Urban
+Uttar Pradesh,2019-11-01,Monthly,8.15,12.57,44.18,Rural
+Maharashtra,2019-11-01,Monthly,5.59,7.14,39.08,Urban
+Maharashtra,2019-11-01,Monthly,4.19,12.69,43.37,Rural
+Tamil Nadu,2019-11-01,Monthly,7.01,6.88,38.76,Urban
+Tamil Nadu,2019-11-01,Monthly,1.34,12.13,41.63,Rural
+Karnataka,2019-11-01,Monthly,3.89,7.87,40.32,Urban
+Karnataka,2019-11-01,Monthly,3.9,12.55,41.88,Rural
+Gujarat,2019-11-01,Monthly,4.51,6.44,38.1,Urban
+Gujarat,2019-11-01,Monthly,2.04,11.77,41.59,Rural
+Kerala,2019-11-01,Monthly,9.64,7.01,37.68,Urban
+Kerala,2019-11-01,Monthly,7.78,11.57,41.52,Rural
+West Bengal,2019-11-01,Monthly,7.95,6.09,37.5,Urban
+West Bengal,2019-11-01,Monthly,4.83,11.09,40.38,Rural
+Haryana,2019-12-01,Monthly,19.65,5.16,38.39,Urban
+Haryana,2019-12-01,Monthly,16.05,11.2,42.99,Rural
+Rajasthan,2019-12-01,Monthly,15.92,5.67,37.86,Urban
+Rajasthan,2019-12-01,Monthly,10.7,11.39,42.02,Rural
+Bihar,2019-12-01,Monthly,14.8,6.26,39.45,Urban
+Bihar,2019-12-01,Monthly,9.12,11.26,41.02,Rural
+Jharkhand,2019-12-01,Monthly,12.27,6.16,36.93,Urban
+Jharkhand,2019-12-01,Monthly,9.03,11.18,40.56,Rural
+Delhi,2019-12-01,Monthly,10.75,6.48,38.17,Urban
+Delhi,2019-12-01,Monthly,7.03,11.88,40.78,Rural
+Uttar Pradesh,2019-12-01,Monthly,7.71,5.34,34.63,Urban
+Uttar Pradesh,2019-12-01,Monthly,6.12,11.66,41.55,Rural
+Maharashtra,2019-12-01,Monthly,8.12,5.96,33.79,Urban
+Maharashtra,2019-12-01,Monthly,5.61,11.14,39.81,Rural
+Tamil Nadu,2019-12-01,Monthly,5.56,6.34,36.46,Urban
+Tamil Nadu,2019-12-01,Monthly,5.06,12.49,44.26,Rural
+Karnataka,2019-12-01,Monthly,7.58,7.17,37.85,Urban
+Karnataka,2019-12-01,Monthly,2.48,12.33,41.7,Rural
+Gujarat,2019-12-01,Monthly,8.18,6.48,39.08,Urban
+Gujarat,2019-12-01,Monthly,2.85,11.77,40.96,Rural
+Kerala,2019-12-01,Monthly,10.89,6.42,37.85,Urban
+Kerala,2019-12-01,Monthly,7.0,11.87,42.0,Rural
+West Bengal,2019-12-01,Monthly,5.96,6.5,38.8,Urban
+West Bengal,2019-12-01,Monthly,3.6,12.01,41.41,Rural
+Haryana,2020-01-01,Monthly,18.84,5.47,39.05,Urban
+Haryana,2020-01-01,Monthly,16.25,10.19,40.62,Rural
+Rajasthan,2020-01-01,Monthly,15.61,6.0,36.29,Urban
+Rajasthan,2020-01-01,Monthly,12.47,9.47,38.66,Rural
+Bihar,2020-01-01,Monthly,13.89,6.01,37.47,Urban
+Bihar,2020-01-01,Monthly,10.97,11.51,41.84,Rural
+Jharkhand,2020-01-01,Monthly,11.78,5.58,36.04,Urban
+Jharkhand,2020-01-01,Monthly,10.42,11.5,43.37,Rural
+Delhi,2020-01-01,Monthly,8.95,5.73,35.24,Urban
+Delhi,2020-01-01,Monthly,8.19,11.28,40.89,Rural
+Uttar Pradesh,2020-01-01,Monthly,9.16,6.47,39.37,Urban
+Uttar Pradesh,2020-01-01,Monthly,5.65,11.41,42.22,Rural
+Maharashtra,2020-01-01,Monthly,7.73,6.51,37.95,Urban
+Maharashtra,2020-01-01,Monthly,6.15,12.14,40.57,Rural
+Tamil Nadu,2020-01-01,Monthly,6.65,6.31,35.88,Urban
+Tamil Nadu,2020-01-01,Monthly,2.82,11.91,40.37,Rural
+Karnataka,2020-01-01,Monthly,6.61,6.8,36.87,Urban
+Karnataka,2020-01-01,Monthly,4.37,12.71,43.65,Rural
+Gujarat,2020-01-01,Monthly,6.7,6.01,34.98,Urban
+Gujarat,2020-01-01,Monthly,1.35,12.14,41.68,Rural
+Kerala,2020-01-01,Monthly,10.22,6.78,40.62,Urban
+Kerala,2020-01-01,Monthly,7.96,11.39,41.15,Rural
+West Bengal,2020-01-01,Monthly,8.61,7.0,38.47,Urban
+West Bengal,2020-01-01,Monthly,7.51,11.85,41.96,Rural
+Haryana,2020-02-01,Monthly,19.03,6.05,37.67,Urban
+Haryana,2020-02-01,Monthly,18.35,10.55,41.82,Rural
+Rajasthan,2020-02-01,Monthly,16.54,6.3,39.6,Urban
+Rajasthan,2020-02-01,Monthly,12.71,9.97,42.0,Rural
+Bihar,2020-02-01,Monthly,15.02,4.55,32.33,Urban
+Bihar,2020-02-01,Monthly,12.2,10.71,42.22,Rural
+Jharkhand,2020-02-01,Monthly,12.92,6.34,39.86,Urban
+Jharkhand,2020-02-01,Monthly,13.27,10.94,41.5,Rural
+Delhi,2020-02-01,Monthly,14.18,5.76,38.0,Urban
+Delhi,2020-02-01,Monthly,9.38,10.79,41.45,Rural
+Uttar Pradesh,2020-02-01,Monthly,9.92,6.52,36.69,Urban
+Uttar Pradesh,2020-02-01,Monthly,7.34,11.38,41.08,Rural
+Maharashtra,2020-02-01,Monthly,8.25,6.31,38.73,Urban
+Maharashtra,2020-02-01,Monthly,3.95,12.29,43.16,Rural
+Tamil Nadu,2020-02-01,Monthly,6.04,6.94,38.47,Urban
+Tamil Nadu,2020-02-01,Monthly,3.02,12.43,41.84,Rural
+Karnataka,2020-02-01,Monthly,7.11,6.26,38.75,Urban
+Karnataka,2020-02-01,Monthly,4.16,11.63,41.05,Rural
+Gujarat,2020-02-01,Monthly,6.86,7.62,40.02,Urban
+Gujarat,2020-02-01,Monthly,4.45,11.97,41.34,Rural
+Kerala,2020-02-01,Monthly,11.94,6.32,37.98,Urban
+Kerala,2020-02-01,Monthly,9.11,11.04,41.41,Rural
+West Bengal,2020-02-01,Monthly,8.84,6.62,38.75,Urban
+West Bengal,2020-02-01,Monthly,6.77,11.76,42.51,Rural
+Haryana,2020-03-01,Monthly,21.83,5.19,38.37,Urban
+Haryana,2020-03-01,Monthly,19.69,9.24,40.75,Rural
+Rajasthan,2020-03-01,Monthly,15.55,5.76,36.27,Urban
+Rajasthan,2020-03-01,Monthly,13.5,10.86,40.99,Rural
+Bihar,2020-03-01,Monthly,15.67,6.2,38.27,Urban
+Bihar,2020-03-01,Monthly,13.08,9.87,38.34,Rural
+Jharkhand,2020-03-01,Monthly,12.0,6.24,37.85,Urban
+Jharkhand,2020-03-01,Monthly,12.65,11.41,43.28,Rural
+Delhi,2020-03-01,Monthly,12.55,6.13,38.53,Urban
+Delhi,2020-03-01,Monthly,10.2,11.38,42.98,Rural
+Uttar Pradesh,2020-03-01,Monthly,11.79,6.09,38.82,Urban
+Uttar Pradesh,2020-03-01,Monthly,9.07,11.64,42.55,Rural
+Maharashtra,2020-03-01,Monthly,7.86,6.12,36.51,Urban
+Maharashtra,2020-03-01,Monthly,6.4,11.4,40.07,Rural
+Tamil Nadu,2020-03-01,Monthly,6.93,6.58,37.49,Urban
+Tamil Nadu,2020-03-01,Monthly,8.09,11.39,39.43,Rural
+Karnataka,2020-03-01,Monthly,7.56,6.7,38.42,Urban
+Karnataka,2020-03-01,Monthly,4.99,12.27,41.27,Rural
+Gujarat,2020-03-01,Monthly,6.1,6.73,39.5,Urban
+Gujarat,2020-03-01,Monthly,3.63,11.69,39.89,Rural
+Kerala,2020-03-01,Monthly,13.39,6.05,37.68,Urban
+Kerala,2020-03-01,Monthly,7.67,10.84,41.16,Rural
+West Bengal,2020-03-01,Monthly,9.0,6.97,38.14,Urban
+West Bengal,2020-03-01,Monthly,10.19,11.45,40.62,Rural
+Haryana,2020-04-01,Monthly,39.88,3.95,33.7,Urban
+Haryana,2020-04-01,Monthly,34.18,7.32,37.79,Rural
+Rajasthan,2020-04-01,Monthly,33.77,4.15,31.61,Urban
+Rajasthan,2020-04-01,Monthly,29.51,7.77,36.73,Rural
+Bihar,2020-04-01,Monthly,34.79,3.95,34.2,Urban
+Bihar,2020-04-01,Monthly,29.76,8.6,39.99,Rural
+Jharkhand,2020-04-01,Monthly,34.08,4.82,35.79,Urban
+Jharkhand,2020-04-01,Monthly,28.19,8.48,38.52,Rural
+Delhi,2020-04-01,Monthly,30.51,4.08,34.98,Urban
+Delhi,2020-04-01,Monthly,25.34,9.16,39.58,Rural
+Uttar Pradesh,2020-04-01,Monthly,31.15,3.92,33.52,Urban
+Uttar Pradesh,2020-04-01,Monthly,23.75,8.67,37.78,Rural
+Maharashtra,2020-04-01,Monthly,28.56,4.59,33.38,Urban
+Maharashtra,2020-04-01,Monthly,20.72,9.11,38.3,Rural
+Tamil Nadu,2020-04-01,Monthly,26.09,4.59,33.57,Urban
+Tamil Nadu,2020-04-01,Monthly,21.12,9.5,40.28,Rural
+Karnataka,2020-04-01,Monthly,25.74,3.97,30.78,Urban
+Karnataka,2020-04-01,Monthly,20.22,9.24,36.6,Rural
+Gujarat,2020-04-01,Monthly,25.03,5.06,35.86,Urban
+Gujarat,2020-04-01,Monthly,19.75,9.03,37.49,Rural
+Kerala,2020-04-01,Monthly,32.3,3.16,30.45,Urban
+Kerala,2020-04-01,Monthly,24.31,8.79,37.65,Rural
+West Bengal,2020-04-01,Monthly,29.13,4.79,33.35,Urban
+West Bengal,2020-04-01,Monthly,24.25,8.95,37.9,Rural
+Haryana,2020-05-01,Monthly,42.4,3.76,32.51,Urban
+Haryana,2020-05-01,Monthly,36.72,7.55,37.05,Rural
+Rajasthan,2020-05-01,Monthly,35.1,3.38,31.22,Urban
+Rajasthan,2020-05-01,Monthly,31.9,6.96,36.67,Rural
+Bihar,2020-05-01,Monthly,35.32,4.75,32.06,Urban
+Bihar,2020-05-01,Monthly,32.88,7.21,36.43,Rural
+Jharkhand,2020-05-01,Monthly,34.24,3.72,30.49,Urban
+Jharkhand,2020-05-01,Monthly,28.9,7.32,36.92,Rural
+Delhi,2020-05-01,Monthly,33.36,4.32,33.57,Urban
+Delhi,2020-05-01,Monthly,29.16,7.75,35.07,Rural
+Uttar Pradesh,2020-05-01,Monthly,31.12,4.43,34.3,Urban
+Uttar Pradesh,2020-05-01,Monthly,24.99,8.36,36.58,Rural
+Maharashtra,2020-05-01,Monthly,30.47,4.86,33.14,Urban
+Maharashtra,2020-05-01,Monthly,25.41,8.47,36.67,Rural
+Tamil Nadu,2020-05-01,Monthly,31.53,4.23,36.29,Urban
+Tamil Nadu,2020-05-01,Monthly,22.88,8.72,39.28,Rural
+Karnataka,2020-05-01,Monthly,27.05,4.61,32.62,Urban
+Karnataka,2020-05-01,Monthly,22.89,8.11,36.07,Rural
+Gujarat,2020-05-01,Monthly,26.92,5.19,32.03,Urban
+Gujarat,2020-05-01,Monthly,22.53,8.75,38.38,Rural
+Kerala,2020-05-01,Monthly,32.7,3.15,32.28,Urban
+Kerala,2020-05-01,Monthly,25.88,6.85,34.33,Rural
+West Bengal,2020-05-01,Monthly,29.79,4.64,35.34,Urban
+West Bengal,2020-05-01,Monthly,27.02,8.52,37.67,Rural
+Haryana,2020-06-01,Monthly,33.32,4.76,36.04,Urban
+Haryana,2020-06-01,Monthly,28.18,8.77,39.79,Rural
+Rajasthan,2020-06-01,Monthly,29.41,4.03,33.57,Urban
+Rajasthan,2020-06-01,Monthly,24.61,8.64,39.44,Rural
+Bihar,2020-06-01,Monthly,28.64,5.05,36.11,Urban
+Bihar,2020-06-01,Monthly,24.82,8.87,40.87,Rural
+Jharkhand,2020-06-01,Monthly,29.56,4.92,34.45,Urban
+Jharkhand,2020-06-01,Monthly,22.29,8.3,38.33,Rural
+Delhi,2020-06-01,Monthly,26.22,4.89,32.91,Urban
+Delhi,2020-06-01,Monthly,22.58,8.87,37.75,Rural
+Uttar Pradesh,2020-06-01,Monthly,23.41,5.2,34.31,Urban
+Uttar Pradesh,2020-06-01,Monthly,18.67,9.97,41.56,Rural
+Maharashtra,2020-06-01,Monthly,23.11,5.38,35.4,Urban
+Maharashtra,2020-06-01,Monthly,16.02,9.75,38.88,Rural
+Tamil Nadu,2020-06-01,Monthly,20.69,5.62,36.24,Urban
+Tamil Nadu,2020-06-01,Monthly,16.77,10.81,41.26,Rural
+Karnataka,2020-06-01,Monthly,20.3,5.13,35.81,Urban
+Karnataka,2020-06-01,Monthly,15.24,10.24,38.05,Rural
+Gujarat,2020-06-01,Monthly,20.31,5.64,34.92,Urban
+Gujarat,2020-06-01,Monthly,12.02,9.76,35.93,Rural
+Kerala,2020-06-01,Monthly,25.18,4.53,35.63,Urban
+Kerala,2020-06-01,Monthly,19.59,10.41,41.96,Rural
+West Bengal,2020-06-01,Monthly,23.5,4.82,34.59,Urban
+West Bengal,2020-06-01,Monthly,15.47,10.27,39.34,Rural
+Haryana,2020-07-01,Monthly,23.47,4.73,35.76,Urban
+Haryana,2020-07-01,Monthly,21.24,8.85,40.53,Rural
+Rajasthan,2020-07-01,Monthly,21.58,5.48,37.88,Urban
+Rajasthan,2020-07-01,Monthly,15.27,10.33,38.96,Rural
+Bihar,2020-07-01,Monthly,16.44,5.26,36.23,Urban
+Bihar,2020-07-01,Monthly,17.49,9.9,39.44,Rural
+Jharkhand,2020-07-01,Monthly,19.22,5.91,39.5,Urban
+Jharkhand,2020-07-01,Monthly,16.11,10.04,38.22,Rural
+Delhi,2020-07-01,Monthly,16.46,5.62,35.91,Urban
+Delhi,2020-07-01,Monthly,12.68,11.02,40.79,Rural
+Uttar Pradesh,2020-07-01,Monthly,15.42,5.41,34.37,Urban
+Uttar Pradesh,2020-07-01,Monthly,13.02,9.44,37.63,Rural
+Maharashtra,2020-07-01,Monthly,13.86,6.14,37.16,Urban
+Maharashtra,2020-07-01,Monthly,12.05,11.09,41.15,Rural
+Tamil Nadu,2020-07-01,Monthly,15.48,5.49,36.43,Urban
+Tamil Nadu,2020-07-01,Monthly,10.07,10.91,41.11,Rural
+Karnataka,2020-07-01,Monthly,10.46,6.87,40.21,Urban
+Karnataka,2020-07-01,Monthly,7.89,11.52,41.82,Rural
+Gujarat,2020-07-01,Monthly,10.52,5.85,37.59,Urban
+Gujarat,2020-07-01,Monthly,8.29,12.08,43.32,Rural
+Kerala,2020-07-01,Monthly,15.59,5.55,35.99,Urban
+Kerala,2020-07-01,Monthly,12.82,10.75,39.88,Rural
+West Bengal,2020-07-01,Monthly,12.29,6.12,38.04,Urban
+West Bengal,2020-07-01,Monthly,11.71,10.73,38.76,Rural
+Haryana,2020-08-01,Monthly,25.87,4.78,38.19,Urban
+Haryana,2020-08-01,Monthly,22.51,8.98,41.06,Rural
+Rajasthan,2020-08-01,Monthly,20.17,5.78,37.3,Urban
+Rajasthan,2020-08-01,Monthly,17.49,10.64,40.89,Rural
+Bihar,2020-08-01,Monthly,20.15,4.75,32.45,Urban
+Bihar,2020-08-01,Monthly,15.72,9.6,37.82,Rural
+Jharkhand,2020-08-01,Monthly,19.27,5.43,35.12,Urban
+Jharkhand,2020-08-01,Monthly,13.99,10.69,39.44,Rural
+Delhi,2020-08-01,Monthly,16.0,5.24,37.44,Urban
+Delhi,2020-08-01,Monthly,15.75,10.39,41.35,Rural
+Uttar Pradesh,2020-08-01,Monthly,15.03,5.93,34.64,Urban
+Uttar Pradesh,2020-08-01,Monthly,11.14,10.53,40.14,Rural
+Maharashtra,2020-08-01,Monthly,11.56,6.36,37.79,Urban
+Maharashtra,2020-08-01,Monthly,10.02,11.1,40.44,Rural
+Tamil Nadu,2020-08-01,Monthly,11.34,6.12,40.09,Urban
+Tamil Nadu,2020-08-01,Monthly,10.29,11.14,42.5,Rural
+Karnataka,2020-08-01,Monthly,13.35,6.55,38.24,Urban
+Karnataka,2020-08-01,Monthly,8.03,11.0,40.12,Rural
+Gujarat,2020-08-01,Monthly,10.53,6.58,38.85,Urban
+Gujarat,2020-08-01,Monthly,6.2,12.05,41.69,Rural
+Kerala,2020-08-01,Monthly,16.02,5.87,37.87,Urban
+Kerala,2020-08-01,Monthly,11.38,9.84,39.15,Rural
+West Bengal,2020-08-01,Monthly,13.76,5.77,36.62,Urban
+West Bengal,2020-08-01,Monthly,7.35,11.12,38.58,Rural
+Haryana,2020-09-01,Monthly,23.07,4.89,37.29,Urban
+Haryana,2020-09-01,Monthly,22.48,9.46,40.23,Rural
+Rajasthan,2020-09-01,Monthly,22.06,5.6,39.02,Urban
+Rajasthan,2020-09-01,Monthly,15.95,10.26,39.96,Rural
+Bihar,2020-09-01,Monthly,17.98,6.07,36.16,Urban
+Bihar,2020-09-01,Monthly,15.07,11.22,43.9,Rural
+Jharkhand,2020-09-01,Monthly,19.16,5.99,37.29,Urban
+Jharkhand,2020-09-01,Monthly,13.5,10.33,39.17,Rural
+Delhi,2020-09-01,Monthly,16.99,5.28,36.81,Urban
+Delhi,2020-09-01,Monthly,11.5,9.55,38.31,Rural
+Uttar Pradesh,2020-09-01,Monthly,13.82,6.21,38.44,Urban
+Uttar Pradesh,2020-09-01,Monthly,8.31,10.99,40.16,Rural
+Maharashtra,2020-09-01,Monthly,13.81,5.45,34.56,Urban
+Maharashtra,2020-09-01,Monthly,10.48,11.24,41.12,Rural
+Tamil Nadu,2020-09-01,Monthly,11.23,6.47,37.24,Urban
+Tamil Nadu,2020-09-01,Monthly,7.31,11.13,41.77,Rural
+Karnataka,2020-09-01,Monthly,10.56,5.99,37.02,Urban
+Karnataka,2020-09-01,Monthly,7.28,10.62,39.52,Rural
+Gujarat,2020-09-01,Monthly,9.01,6.1,35.09,Urban
+Gujarat,2020-09-01,Monthly,5.23,11.39,41.52,Rural
+Kerala,2020-09-01,Monthly,13.98,6.24,35.81,Urban
+Kerala,2020-09-01,Monthly,12.06,10.76,40.13,Rural
+West Bengal,2020-09-01,Monthly,10.48,6.86,36.69,Urban
+West Bengal,2020-09-01,Monthly,10.05,11.14,40.55,Rural
+Haryana,2020-10-01,Monthly,20.07,4.63,34.8,Urban
+Haryana,2020-10-01,Monthly,16.42,10.6,40.43,Rural
+Rajasthan,2020-10-01,Monthly,14.44,5.15,34.9,Urban
+Rajasthan,2020-10-01,Monthly,8.86,11.18,41.15,Rural
+Bihar,2020-10-01,Monthly,12.92,6.86,39.42,Urban
+Bihar,2020-10-01,Monthly,10.3,10.52,38.3,Rural
+Jharkhand,2020-10-01,Monthly,13.1,6.58,38.26,Urban
+Jharkhand,2020-10-01,Monthly,8.31,11.91,44.51,Rural
+Delhi,2020-10-01,Monthly,12.01,5.49,35.27,Urban
+Delhi,2020-10-01,Monthly,9.96,11.4,41.11,Rural
+Uttar Pradesh,2020-10-01,Monthly,9.25,6.88,37.64,Urban
+Uttar Pradesh,2020-10-01,Monthly,5.83,10.69,38.83,Rural
+Maharashtra,2020-10-01,Monthly,7.39,6.12,38.39,Urban
+Maharashtra,2020-10-01,Monthly,3.09,11.68,40.63,Rural
+Tamil Nadu,2020-10-01,Monthly,4.87,6.32,36.86,Urban
+Tamil Nadu,2020-10-01,Monthly,4.34,12.21,42.71,Rural
+Karnataka,2020-10-01,Monthly,5.06,6.48,38.01,Urban
+Karnataka,2020-10-01,Monthly,1.33,11.65,40.09,Rural
+Gujarat,2020-10-01,Monthly,3.41,7.15,38.04,Urban
+Gujarat,2020-10-01,Monthly,1.2,12.23,41.54,Rural
+Kerala,2020-10-01,Monthly,10.26,5.85,37.78,Urban
+Kerala,2020-10-01,Monthly,5.6,12.13,41.54,Rural
+West Bengal,2020-10-01,Monthly,5.65,7.2,38.32,Urban
+West Bengal,2020-10-01,Monthly,5.02,11.81,42.33,Rural
+Haryana,2020-11-01,Monthly,18.77,4.57,35.37,Urban
+Haryana,2020-11-01,Monthly,17.04,9.8,40.02,Rural
+Rajasthan,2020-11-01,Monthly,13.07,5.76,35.69,Urban
+Rajasthan,2020-11-01,Monthly,10.9,11.4,42.07,Rural
+Bihar,2020-11-01,Monthly,13.55,6.74,38.16,Urban
+Bihar,2020-11-01,Monthly,9.13,11.69,41.42,Rural
+Jharkhand,2020-11-01,Monthly,13.69,5.66,35.67,Urban
+Jharkhand,2020-11-01,Monthly,10.89,11.37,42.26,Rural
+Delhi,2020-11-01,Monthly,10.76,6.33,37.22,Urban
+Delhi,2020-11-01,Monthly,7.82,11.49,41.44,Rural
+Uttar Pradesh,2020-11-01,Monthly,8.05,7.67,38.6,Urban
+Uttar Pradesh,2020-11-01,Monthly,3.95,11.83,41.99,Rural
+Maharashtra,2020-11-01,Monthly,7.24,6.85,37.87,Urban
+Maharashtra,2020-11-01,Monthly,4.99,12.31,41.79,Rural
+Tamil Nadu,2020-11-01,Monthly,3.62,7.39,40.19,Urban
+Tamil Nadu,2020-11-01,Monthly,4.49,11.08,39.67,Rural
+Karnataka,2020-11-01,Monthly,5.46,6.8,37.77,Urban
+Karnataka,2020-11-01,Monthly,3.59,11.58,38.85,Rural
+Gujarat,2020-11-01,Monthly,4.51,6.2,37.49,Urban
+Gujarat,2020-11-01,Monthly,2.15,11.35,37.88,Rural
+Kerala,2020-11-01,Monthly,8.06,6.49,37.88,Urban
+Kerala,2020-11-01,Monthly,8.09,11.13,41.23,Rural
+West Bengal,2020-11-01,Monthly,7.34,7.09,39.71,Urban
+West Bengal,2020-11-01,Monthly,4.58,11.23,41.15,Rural
+Haryana,2020-12-01,Monthly,19.51,5.57,35.16,Urban
+Haryana,2020-12-01,Monthly,16.33,10.93,45.08,Rural
+Rajasthan,2020-12-01,Monthly,14.67,6.9,40.5,Urban
+Rajasthan,2020-12-01,Monthly,11.12,11.16,41.84,Rural
+Bihar,2020-12-01,Monthly,13.7,5.92,36.75,Urban
+Bihar,2020-12-01,Monthly,8.73,11.58,41.7,Rural
+Jharkhand,2020-12-01,Monthly,12.24,6.17,35.38,Urban
+Jharkhand,2020-12-01,Monthly,9.99,10.81,40.41,Rural
+Delhi,2020-12-01,Monthly,9.54,5.96,36.26,Urban
+Delhi,2020-12-01,Monthly,9.64,11.21,40.54,Rural
+Uttar Pradesh,2020-12-01,Monthly,8.4,6.51,38.17,Urban
+Uttar Pradesh,2020-12-01,Monthly,7.05,10.8,40.7,Rural
+Maharashtra,2020-12-01,Monthly,5.27,6.14,37.0,Urban
+Maharashtra,2020-12-01,Monthly,4.34,12.54,40.8,Rural
+Tamil Nadu,2020-12-01,Monthly,4.48,6.43,38.11,Urban
+Tamil Nadu,2020-12-01,Monthly,2.94,11.33,41.71,Rural
+Karnataka,2020-12-01,Monthly,5.75,7.03,40.65,Urban
+Karnataka,2020-12-01,Monthly,2.87,12.48,43.04,Rural
+Gujarat,2020-12-01,Monthly,4.05,6.41,34.39,Urban
+Gujarat,2020-12-01,Monthly,1.66,11.84,39.98,Rural
+Kerala,2020-12-01,Monthly,9.25,6.51,37.01,Urban
+Kerala,2020-12-01,Monthly,5.52,11.72,43.07,Rural
+West Bengal,2020-12-01,Monthly,7.36,7.46,40.68,Urban
+West Bengal,2020-12-01,Monthly,5.29,11.2,40.09,Rural
+Haryana,2021-01-01,Monthly,19.68,5.67,37.86,Urban
+Haryana,2021-01-01,Monthly,16.67,9.79,41.18,Rural
+Rajasthan,2021-01-01,Monthly,14.73,5.78,39.17,Urban
+Rajasthan,2021-01-01,Monthly,12.19,10.65,40.27,Rural
+Bihar,2021-01-01,Monthly,13.47,6.67,40.02,Urban
+Bihar,2021-01-01,Monthly,9.56,11.26,42.51,Rural
+Jharkhand,2021-01-01,Monthly,12.37,6.12,38.27,Urban
+Jharkhand,2021-01-01,Monthly,11.08,10.54,40.34,Rural
+Delhi,2021-01-01,Monthly,10.98,6.55,36.95,Urban
+Delhi,2021-01-01,Monthly,9.49,12.76,44.06,Rural
+Uttar Pradesh,2021-01-01,Monthly,8.37,6.1,37.91,Urban
+Uttar Pradesh,2021-01-01,Monthly,5.74,11.1,40.55,Rural
+Maharashtra,2021-01-01,Monthly,6.14,6.19,37.58,Urban
+Maharashtra,2021-01-01,Monthly,5.33,12.38,40.12,Rural
+Tamil Nadu,2021-01-01,Monthly,6.4,6.2,37.91,Urban
+Tamil Nadu,2021-01-01,Monthly,5.88,12.3,43.18,Rural
+Karnataka,2021-01-01,Monthly,4.52,6.43,38.12,Urban
+Karnataka,2021-01-01,Monthly,4.71,12.24,42.71,Rural
+Gujarat,2021-01-01,Monthly,2.52,6.88,36.32,Urban
+Gujarat,2021-01-01,Monthly,3.63,11.92,43.16,Rural
+Kerala,2021-01-01,Monthly,10.73,6.0,39.32,Urban
+Kerala,2021-01-01,Monthly,7.49,11.53,41.91,Rural
+West Bengal,2021-01-01,Monthly,6.56,6.42,37.31,Urban
+West Bengal,2021-01-01,Monthly,5.54,11.37,40.65,Rural
+Haryana,2021-02-01,Monthly,20.26,5.64,38.46,Urban
+Haryana,2021-02-01,Monthly,16.95,9.7,41.64,Rural
+Rajasthan,2021-02-01,Monthly,16.52,5.93,37.8,Urban
+Rajasthan,2021-02-01,Monthly,14.16,9.24,38.57,Rural
+Bihar,2021-02-01,Monthly,14.9,6.09,37.79,Urban
+Bihar,2021-02-01,Monthly,11.19,11.65,42.5,Rural
+Jharkhand,2021-02-01,Monthly,14.23,5.28,37.41,Urban
+Jharkhand,2021-02-01,Monthly,11.65,11.71,43.33,Rural
+Delhi,2021-02-01,Monthly,11.43,6.75,38.81,Urban
+Delhi,2021-02-01,Monthly,11.21,10.62,40.19,Rural
+Uttar Pradesh,2021-02-01,Monthly,11.02,5.93,37.89,Urban
+Uttar Pradesh,2021-02-01,Monthly,7.76,11.76,42.37,Rural
+Maharashtra,2021-02-01,Monthly,8.24,6.95,37.41,Urban
+Maharashtra,2021-02-01,Monthly,4.11,11.69,40.62,Rural
+Tamil Nadu,2021-02-01,Monthly,8.57,5.64,35.55,Urban
+Tamil Nadu,2021-02-01,Monthly,2.46,11.77,41.55,Rural
+Karnataka,2021-02-01,Monthly,6.28,6.59,38.79,Urban
+Karnataka,2021-02-01,Monthly,4.05,12.05,41.05,Rural
+Gujarat,2021-02-01,Monthly,6.42,6.39,36.76,Urban
+Gujarat,2021-02-01,Monthly,4.15,11.61,42.09,Rural
+Kerala,2021-02-01,Monthly,11.82,6.48,36.17,Urban
+Kerala,2021-02-01,Monthly,9.33,11.46,41.93,Rural
+West Bengal,2021-02-01,Monthly,9.07,6.49,38.82,Urban
+West Bengal,2021-02-01,Monthly,6.66,11.79,42.81,Rural
+Haryana,2021-03-01,Monthly,20.32,5.01,36.01,Urban
+Haryana,2021-03-01,Monthly,16.09,11.36,42.59,Rural
+Rajasthan,2021-03-01,Monthly,18.27,5.67,35.36,Urban
+Rajasthan,2021-03-01,Monthly,15.36,10.4,40.81,Rural
+Bihar,2021-03-01,Monthly,13.09,5.85,38.2,Urban
+Bihar,2021-03-01,Monthly,12.62,10.45,39.16,Rural
+Jharkhand,2021-03-01,Monthly,15.53,5.4,36.63,Urban
+Jharkhand,2021-03-01,Monthly,9.13,11.0,41.1,Rural
+Delhi,2021-03-01,Monthly,11.39,6.24,38.48,Urban
+Delhi,2021-03-01,Monthly,9.02,11.48,40.67,Rural
+Uttar Pradesh,2021-03-01,Monthly,11.56,6.45,37.6,Urban
+Uttar Pradesh,2021-03-01,Monthly,6.72,11.68,41.55,Rural
+Maharashtra,2021-03-01,Monthly,8.18,6.35,38.45,Urban
+Maharashtra,2021-03-01,Monthly,6.36,10.87,42.33,Rural
+Tamil Nadu,2021-03-01,Monthly,9.61,5.42,33.23,Urban
+Tamil Nadu,2021-03-01,Monthly,6.53,10.99,41.02,Rural
+Karnataka,2021-03-01,Monthly,6.2,6.25,39.34,Urban
+Karnataka,2021-03-01,Monthly,5.74,11.29,41.42,Rural
+Gujarat,2021-03-01,Monthly,5.96,6.7,36.27,Urban
+Gujarat,2021-03-01,Monthly,4.51,11.01,38.92,Rural
+Kerala,2021-03-01,Monthly,10.85,6.17,39.74,Urban
+Kerala,2021-03-01,Monthly,10.66,10.7,41.45,Rural
+West Bengal,2021-03-01,Monthly,9.25,5.78,36.6,Urban
+West Bengal,2021-03-01,Monthly,7.2,10.28,39.66,Rural
+Haryana,2021-04-01,Monthly,29.09,4.22,33.75,Urban
+Haryana,2021-04-01,Monthly,23.01,9.67,38.84,Rural
+Rajasthan,2021-04-01,Monthly,25.27,4.54,36.82,Urban
+Rajasthan,2021-04-01,Monthly,18.99,9.48,40.47,Rural
+Bihar,2021-04-01,Monthly,24.81,4.78,34.65,Urban
+Bihar,2021-04-01,Monthly,17.67,9.75,40.4,Rural
+Jharkhand,2021-04-01,Monthly,22.61,4.98,36.1,Urban
+Jharkhand,2021-04-01,Monthly,17.95,9.94,40.51,Rural
+Delhi,2021-04-01,Monthly,21.14,5.48,37.64,Urban
+Delhi,2021-04-01,Monthly,15.78,10.78,40.31,Rural
+Uttar Pradesh,2021-04-01,Monthly,17.94,5.12,37.6,Urban
+Uttar Pradesh,2021-04-01,Monthly,14.15,11.12,42.51,Rural
+Maharashtra,2021-04-01,Monthly,17.4,5.53,35.61,Urban
+Maharashtra,2021-04-01,Monthly,11.44,10.25,38.97,Rural
+Tamil Nadu,2021-04-01,Monthly,17.03,5.21,35.3,Urban
+Tamil Nadu,2021-04-01,Monthly,9.82,11.21,40.74,Rural
+Karnataka,2021-04-01,Monthly,16.17,5.99,37.9,Urban
+Karnataka,2021-04-01,Monthly,10.84,10.83,40.61,Rural
+Gujarat,2021-04-01,Monthly,14.53,6.22,39.77,Urban
+Gujarat,2021-04-01,Monthly,8.88,11.24,40.8,Rural
+Kerala,2021-04-01,Monthly,18.77,5.78,38.13,Urban
+Kerala,2021-04-01,Monthly,13.59,11.09,41.93,Rural
+West Bengal,2021-04-01,Monthly,17.12,6.31,39.12,Urban
+West Bengal,2021-04-01,Monthly,13.0,11.16,42.54,Rural
+Haryana,2021-05-01,Monthly,29.67,4.88,35.46,Urban
+Haryana,2021-05-01,Monthly,24.72,8.8,40.17,Rural
+Rajasthan,2021-05-01,Monthly,25.54,4.61,36.35,Urban
+Rajasthan,2021-05-01,Monthly,18.28,9.14,41.0,Rural
+Bihar,2021-05-01,Monthly,24.23,5.53,35.73,Urban
+Bihar,2021-05-01,Monthly,17.96,9.99,41.14,Rural
+Jharkhand,2021-05-01,Monthly,23.23,5.24,37.56,Urban
+Jharkhand,2021-05-01,Monthly,18.7,9.53,38.66,Rural
+Delhi,2021-05-01,Monthly,22.81,6.09,37.44,Urban
+Delhi,2021-05-01,Monthly,15.46,9.31,38.08,Rural
+Uttar Pradesh,2021-05-01,Monthly,20.33,5.59,37.2,Urban
+Uttar Pradesh,2021-05-01,Monthly,12.86,10.37,41.3,Rural
+Maharashtra,2021-05-01,Monthly,18.67,6.34,40.74,Urban
+Maharashtra,2021-05-01,Monthly,12.54,9.71,39.41,Rural
+Tamil Nadu,2021-05-01,Monthly,16.34,4.95,34.81,Urban
+Tamil Nadu,2021-05-01,Monthly,13.39,10.67,40.56,Rural
+Karnataka,2021-05-01,Monthly,15.76,6.05,36.19,Urban
+Karnataka,2021-05-01,Monthly,10.56,10.92,40.95,Rural
+Gujarat,2021-05-01,Monthly,14.92,4.79,34.34,Urban
+Gujarat,2021-05-01,Monthly,9.51,10.47,40.23,Rural
+Kerala,2021-05-01,Monthly,20.46,4.69,36.53,Urban
+Kerala,2021-05-01,Monthly,13.99,10.65,40.76,Rural
+West Bengal,2021-05-01,Monthly,17.43,6.04,36.69,Urban
+West Bengal,2021-05-01,Monthly,14.05,10.15,40.01,Rural
+Haryana,2021-06-01,Monthly,28.82,5.03,37.15,Urban
+Haryana,2021-06-01,Monthly,24.7,9.4,40.35,Rural
+Rajasthan,2021-06-01,Monthly,25.32,5.57,37.63,Urban
+Rajasthan,2021-06-01,Monthly,18.83,9.66,37.44,Rural
+Bihar,2021-06-01,Monthly,24.09,4.57,33.88,Urban
+Bihar,2021-06-01,Monthly,19.16,9.46,39.73,Rural
+Jharkhand,2021-06-01,Monthly,24.45,4.66,34.88,Urban
+Jharkhand,2021-06-01,Monthly,17.64,10.24,40.74,Rural
+Delhi,2021-06-01,Monthly,22.61,5.5,36.75,Urban
+Delhi,2021-06-01,Monthly,15.83,10.2,40.24,Rural
+Uttar Pradesh,2021-06-01,Monthly,19.65,5.86,37.61,Urban
+Uttar Pradesh,2021-06-01,Monthly,13.96,10.07,38.94,Rural
+Maharashtra,2021-06-01,Monthly,17.18,6.48,36.74,Urban
+Maharashtra,2021-06-01,Monthly,11.14,11.25,40.78,Rural
+Tamil Nadu,2021-06-01,Monthly,16.92,6.09,39.96,Urban
+Tamil Nadu,2021-06-01,Monthly,11.67,10.2,38.95,Rural
+Karnataka,2021-06-01,Monthly,16.19,6.04,37.72,Urban
+Karnataka,2021-06-01,Monthly,11.8,10.47,40.01,Rural
+Gujarat,2021-06-01,Monthly,18.09,5.44,37.04,Urban
+Gujarat,2021-06-01,Monthly,8.85,10.92,38.74,Rural
+Kerala,2021-06-01,Monthly,19.91,5.48,36.64,Urban
+Kerala,2021-06-01,Monthly,15.62,9.47,38.88,Rural
+West Bengal,2021-06-01,Monthly,18.76,5.81,37.35,Urban
+West Bengal,2021-06-01,Monthly,12.12,10.59,41.17,Rural
+Haryana,2021-07-01,Monthly,20.43,5.88,36.38,Urban
+Haryana,2021-07-01,Monthly,18.8,10.77,42.41,Rural
+Rajasthan,2021-07-01,Monthly,19.79,5.04,35.24,Urban
+Rajasthan,2021-07-01,Monthly,13.12,10.11,40.22,Rural
+Bihar,2021-07-01,Monthly,14.97,5.85,35.98,Urban
+Bihar,2021-07-01,Monthly,12.46,11.27,42.22,Rural
+Jharkhand,2021-07-01,Monthly,15.06,6.67,37.24,Urban
+Jharkhand,2021-07-01,Monthly,11.76,9.9,38.71,Rural
+Delhi,2021-07-01,Monthly,11.19,6.26,37.83,Urban
+Delhi,2021-07-01,Monthly,9.68,12.25,44.52,Rural
+Uttar Pradesh,2021-07-01,Monthly,11.7,5.68,36.4,Urban
+Uttar Pradesh,2021-07-01,Monthly,8.04,10.87,41.76,Rural
+Maharashtra,2021-07-01,Monthly,8.5,6.41,37.82,Urban
+Maharashtra,2021-07-01,Monthly,4.91,11.55,40.69,Rural
+Tamil Nadu,2021-07-01,Monthly,8.4,7.03,38.71,Urban
+Tamil Nadu,2021-07-01,Monthly,5.08,11.78,40.82,Rural
+Karnataka,2021-07-01,Monthly,8.07,6.68,37.15,Urban
+Karnataka,2021-07-01,Monthly,5.58,12.93,43.44,Rural
+Gujarat,2021-07-01,Monthly,5.65,6.69,37.82,Urban
+Gujarat,2021-07-01,Monthly,3.59,11.2,40.53,Rural
+Kerala,2021-07-01,Monthly,11.9,6.08,36.65,Urban
+Kerala,2021-07-01,Monthly,8.03,11.08,39.85,Rural
+West Bengal,2021-07-01,Monthly,10.17,7.28,38.67,Urban
+West Bengal,2021-07-01,Monthly,7.41,11.35,42.23,Rural
+Haryana,2021-08-01,Monthly,18.88,5.79,40.17,Urban
+Haryana,2021-08-01,Monthly,16.25,10.38,41.44,Rural
+Rajasthan,2021-08-01,Monthly,15.01,6.38,37.34,Urban
+Rajasthan,2021-08-01,Monthly,12.21,10.71,39.41,Rural
+Bihar,2021-08-01,Monthly,15.14,5.31,36.87,Urban
+Bihar,2021-08-01,Monthly,10.88,11.48,41.42,Rural
+Jharkhand,2021-08-01,Monthly,12.56,6.41,37.67,Urban
+Jharkhand,2021-08-01,Monthly,8.18,11.44,43.05,Rural
+Delhi,2021-08-01,Monthly,12.77,6.62,38.17,Urban
+Delhi,2021-08-01,Monthly,10.11,9.96,37.93,Rural
+Uttar Pradesh,2021-08-01,Monthly,10.35,6.47,37.51,Urban
+Uttar Pradesh,2021-08-01,Monthly,8.17,11.61,42.41,Rural
+Maharashtra,2021-08-01,Monthly,5.97,6.69,37.12,Urban
+Maharashtra,2021-08-01,Monthly,3.9,12.56,42.45,Rural
+Tamil Nadu,2021-08-01,Monthly,7.74,5.3,33.2,Urban
+Tamil Nadu,2021-08-01,Monthly,6.77,10.68,40.68,Rural
+Karnataka,2021-08-01,Monthly,8.06,6.91,37.82,Urban
+Karnataka,2021-08-01,Monthly,4.1,12.26,42.19,Rural
+Gujarat,2021-08-01,Monthly,6.67,7.55,41.22,Urban
+Gujarat,2021-08-01,Monthly,1.26,12.89,42.17,Rural
+Kerala,2021-08-01,Monthly,12.42,6.51,37.16,Urban
+Kerala,2021-08-01,Monthly,9.22,12.09,45.36,Rural
+West Bengal,2021-08-01,Monthly,8.74,6.22,37.34,Urban
+West Bengal,2021-08-01,Monthly,5.42,10.45,37.36,Rural
+Haryana,2021-09-01,Monthly,20.01,6.24,37.06,Urban
+Haryana,2021-09-01,Monthly,16.71,10.94,43.44,Rural
+Rajasthan,2021-09-01,Monthly,16.21,6.48,38.22,Urban
+Rajasthan,2021-09-01,Monthly,12.46,11.22,42.24,Rural
+Bihar,2021-09-01,Monthly,13.58,7.01,38.41,Urban
+Bihar,2021-09-01,Monthly,10.7,11.73,42.13,Rural
+Jharkhand,2021-09-01,Monthly,14.25,5.25,37.82,Urban
+Jharkhand,2021-09-01,Monthly,10.67,10.74,38.17,Rural
+Delhi,2021-09-01,Monthly,11.89,6.18,39.3,Urban
+Delhi,2021-09-01,Monthly,7.09,11.66,41.89,Rural
+Uttar Pradesh,2021-09-01,Monthly,8.96,7.44,37.93,Urban
+Uttar Pradesh,2021-09-01,Monthly,7.52,12.25,43.07,Rural
+Maharashtra,2021-09-01,Monthly,8.93,5.69,37.51,Urban
+Maharashtra,2021-09-01,Monthly,4.19,11.94,42.72,Rural
+Tamil Nadu,2021-09-01,Monthly,6.71,6.96,36.76,Urban
+Tamil Nadu,2021-09-01,Monthly,4.82,12.35,42.48,Rural
+Karnataka,2021-09-01,Monthly,5.96,6.3,38.1,Urban
+Karnataka,2021-09-01,Monthly,1.2,12.48,41.73,Rural
+Gujarat,2021-09-01,Monthly,6.53,7.59,40.16,Urban
+Gujarat,2021-09-01,Monthly,1.2,12.31,40.97,Rural
+Kerala,2021-09-01,Monthly,13.19,6.91,40.02,Urban
+Kerala,2021-09-01,Monthly,7.07,11.48,40.18,Rural
+West Bengal,2021-09-01,Monthly,7.39,6.46,37.44,Urban
+West Bengal,2021-09-01,Monthly,7.45,10.52,40.97,Rural
+Haryana,2021-10-01,Monthly,19.64,5.55,36.75,Urban
+Haryana,2021-10-01,Monthly,16.09,10.62,41.09,Rural
+Rajasthan,2021-10-01,Monthly,13.1,6.27,37.02,Urban
+Rajasthan,2021-10-01,Monthly,11.21,10.65,39.09,Rural
+Bihar,2021-10-01,Monthly,14.62,5.35,37.73,Urban
+Bihar,2021-10-01,Monthly,11.26,10.49,39.01,Rural
+Jharkhand,2021-10-01,Monthly,11.51,5.83,36.06,Urban
+Jharkhand,2021-10-01,Monthly,9.39,11.22,40.53,Rural
+Delhi,2021-10-01,Monthly,10.7,6.67,39.27,Urban
+Delhi,2021-10-01,Monthly,7.52,10.58,40.2,Rural
+Uttar Pradesh,2021-10-01,Monthly,9.31,5.51,37.27,Urban
+Uttar Pradesh,2021-10-01,Monthly,5.5,11.93,40.15,Rural
+Maharashtra,2021-10-01,Monthly,4.91,6.74,35.64,Urban
+Maharashtra,2021-10-01,Monthly,5.38,11.24,40.38,Rural
+Tamil Nadu,2021-10-01,Monthly,7.07,5.33,34.31,Urban
+Tamil Nadu,2021-10-01,Monthly,3.18,12.58,43.82,Rural
+Karnataka,2021-10-01,Monthly,5.6,7.73,39.5,Urban
+Karnataka,2021-10-01,Monthly,1.95,12.84,41.47,Rural
+Gujarat,2021-10-01,Monthly,3.01,6.8,39.34,Urban
+Gujarat,2021-10-01,Monthly,1.9,11.77,41.14,Rural
+Kerala,2021-10-01,Monthly,8.81,6.88,38.21,Urban
+Kerala,2021-10-01,Monthly,6.84,11.83,41.61,Rural
+West Bengal,2021-10-01,Monthly,7.02,7.07,38.91,Urban
+West Bengal,2021-10-01,Monthly,8.05,11.13,40.94,Rural
+Haryana,2021-11-01,Monthly,19.75,5.69,39.03,Urban
+Haryana,2021-11-01,Monthly,15.56,10.43,42.31,Rural
+Rajasthan,2021-11-01,Monthly,14.15,6.45,37.93,Urban
+Rajasthan,2021-11-01,Monthly,11.03,9.67,38.74,Rural
+Bihar,2021-11-01,Monthly,11.81,5.87,35.83,Urban
+Bihar,2021-11-01,Monthly,8.99,10.77,40.45,Rural
+Jharkhand,2021-11-01,Monthly,11.82,6.81,39.78,Urban
+Jharkhand,2021-11-01,Monthly,9.42,10.94,40.81,Rural
+Delhi,2021-11-01,Monthly,11.36,6.11,38.68,Urban
+Delhi,2021-11-01,Monthly,8.14,10.67,38.45,Rural
+Uttar Pradesh,2021-11-01,Monthly,9.64,6.97,37.38,Urban
+Uttar Pradesh,2021-11-01,Monthly,4.93,11.92,41.83,Rural
+Maharashtra,2021-11-01,Monthly,6.49,6.63,37.63,Urban
+Maharashtra,2021-11-01,Monthly,4.63,12.46,43.57,Rural
+Tamil Nadu,2021-11-01,Monthly,7.1,6.67,36.75,Urban
+Tamil Nadu,2021-11-01,Monthly,2.46,13.4,43.14,Rural
+Karnataka,2021-11-01,Monthly,5.17,5.94,34.51,Urban
+Karnataka,2021-11-01,Monthly,3.76,12.31,42.33,Rural
+Gujarat,2021-11-01,Monthly,5.61,7.24,38.53,Urban
+Gujarat,2021-11-01,Monthly,2.61,12.92,43.78,Rural
+Kerala,2021-11-01,Monthly,10.7,6.04,37.34,Urban
+Kerala,2021-11-01,Monthly,8.68,11.74,41.82,Rural
+West Bengal,2021-11-01,Monthly,8.04,6.37,36.92,Urban
+West Bengal,2021-11-01,Monthly,6.58,11.27,42.33,Rural
+Haryana,2021-12-01,Monthly,18.85,6.08,40.47,Urban
+Haryana,2021-12-01,Monthly,14.21,11.65,44.34,Rural
+Rajasthan,2021-12-01,Monthly,14.71,6.33,37.24,Urban
+Rajasthan,2021-12-01,Monthly,11.29,11.69,43.22,Rural
+Bihar,2021-12-01,Monthly,13.66,6.09,38.02,Urban
+Bihar,2021-12-01,Monthly,11.64,10.09,40.2,Rural
+Jharkhand,2021-12-01,Monthly,13.16,6.48,38.75,Urban
+Jharkhand,2021-12-01,Monthly,10.04,11.35,41.02,Rural
+Delhi,2021-12-01,Monthly,11.14,6.07,37.07,Urban
+Delhi,2021-12-01,Monthly,10.51,10.62,38.9,Rural
+Uttar Pradesh,2021-12-01,Monthly,7.14,6.4,37.64,Urban
+Uttar Pradesh,2021-12-01,Monthly,3.79,12.01,42.08,Rural
+Maharashtra,2021-12-01,Monthly,4.48,7.5,39.06,Urban
+Maharashtra,2021-12-01,Monthly,5.53,11.93,42.04,Rural
+Tamil Nadu,2021-12-01,Monthly,7.85,7.36,40.32,Urban
+Tamil Nadu,2021-12-01,Monthly,2.45,12.39,41.8,Rural
+Karnataka,2021-12-01,Monthly,3.5,7.76,38.5,Urban
+Karnataka,2021-12-01,Monthly,3.29,12.75,43.71,Rural
+Gujarat,2021-12-01,Monthly,4.61,6.58,38.37,Urban
+Gujarat,2021-12-01,Monthly,1.2,13.34,43.4,Rural
+Kerala,2021-12-01,Monthly,8.8,6.68,39.25,Urban
+Kerala,2021-12-01,Monthly,7.36,12.07,42.19,Rural
+West Bengal,2021-12-01,Monthly,8.18,6.98,39.92,Urban
+West Bengal,2021-12-01,Monthly,5.87,12.12,40.25,Rural
+Haryana,2022-01-01,Monthly,19.52,5.33,39.02,Urban
+Haryana,2022-01-01,Monthly,15.2,11.17,43.51,Rural
+Rajasthan,2022-01-01,Monthly,12.59,6.28,39.51,Urban
+Rajasthan,2022-01-01,Monthly,13.35,10.86,41.52,Rural
+Bihar,2022-01-01,Monthly,14.6,5.51,36.6,Urban
+Bihar,2022-01-01,Monthly,10.18,11.09,42.89,Rural
+Jharkhand,2022-01-01,Monthly,10.57,6.36,39.19,Urban
+Jharkhand,2022-01-01,Monthly,9.07,10.36,38.86,Rural
+Delhi,2022-01-01,Monthly,11.09,6.29,39.35,Urban
+Delhi,2022-01-01,Monthly,10.02,10.73,40.62,Rural
+Uttar Pradesh,2022-01-01,Monthly,10.59,6.22,38.27,Urban
+Uttar Pradesh,2022-01-01,Monthly,5.83,12.85,43.68,Rural
+Maharashtra,2022-01-01,Monthly,5.8,6.72,37.89,Urban
+Maharashtra,2022-01-01,Monthly,2.72,12.13,41.57,Rural
+Tamil Nadu,2022-01-01,Monthly,7.55,6.78,39.76,Urban
+Tamil Nadu,2022-01-01,Monthly,3.16,12.18,42.65,Rural
+Karnataka,2022-01-01,Monthly,6.05,6.32,37.82,Urban
+Karnataka,2022-01-01,Monthly,1.45,12.9,43.82,Rural
+Gujarat,2022-01-01,Monthly,6.4,6.63,37.18,Urban
+Gujarat,2022-01-01,Monthly,4.33,10.83,40.06,Rural
+Kerala,2022-01-01,Monthly,11.22,6.1,36.71,Urban
+Kerala,2022-01-01,Monthly,6.26,11.49,42.05,Rural
+West Bengal,2022-01-01,Monthly,7.8,6.32,38.62,Urban
+West Bengal,2022-01-01,Monthly,4.33,11.3,41.13,Rural
+Haryana,2022-02-01,Monthly,19.24,5.63,38.13,Urban
+Haryana,2022-02-01,Monthly,16.5,10.2,41.62,Rural
+Rajasthan,2022-02-01,Monthly,16.16,6.14,40.1,Urban
+Rajasthan,2022-02-01,Monthly,13.03,10.9,41.29,Rural
+Bihar,2022-02-01,Monthly,15.72,5.5,38.71,Urban
+Bihar,2022-02-01,Monthly,11.6,11.46,43.5,Rural
+Jharkhand,2022-02-01,Monthly,14.2,5.42,36.91,Urban
+Jharkhand,2022-02-01,Monthly,10.36,10.41,39.02,Rural
+Delhi,2022-02-01,Monthly,13.22,5.26,35.09,Urban
+Delhi,2022-02-01,Monthly,7.76,11.37,41.56,Rural
+Uttar Pradesh,2022-02-01,Monthly,11.14,6.73,39.38,Urban
+Uttar Pradesh,2022-02-01,Monthly,6.86,11.5,42.24,Rural
+Maharashtra,2022-02-01,Monthly,8.34,6.53,36.28,Urban
+Maharashtra,2022-02-01,Monthly,5.8,11.8,41.97,Rural
+Tamil Nadu,2022-02-01,Monthly,7.44,5.95,33.66,Urban
+Tamil Nadu,2022-02-01,Monthly,3.98,12.22,41.57,Rural
+Karnataka,2022-02-01,Monthly,6.02,6.34,36.24,Urban
+Karnataka,2022-02-01,Monthly,3.27,12.19,41.82,Rural
+Gujarat,2022-02-01,Monthly,6.44,6.43,36.32,Urban
+Gujarat,2022-02-01,Monthly,3.82,11.33,39.05,Rural
+Kerala,2022-02-01,Monthly,9.86,6.0,37.39,Urban
+Kerala,2022-02-01,Monthly,7.41,11.89,44.41,Rural
+West Bengal,2022-02-01,Monthly,7.41,6.85,36.0,Urban
+West Bengal,2022-02-01,Monthly,5.29,11.68,41.61,Rural
+Haryana,2022-03-01,Monthly,19.36,6.55,37.6,Urban
+Haryana,2022-03-01,Monthly,19.03,10.03,40.37,Rural
+Rajasthan,2022-03-01,Monthly,15.19,5.97,35.29,Urban
+Rajasthan,2022-03-01,Monthly,14.48,10.92,43.22,Rural
+Bihar,2022-03-01,Monthly,14.52,6.4,39.07,Urban
+Bihar,2022-03-01,Monthly,11.37,10.47,39.22,Rural
+Jharkhand,2022-03-01,Monthly,14.99,5.99,36.15,Urban
+Jharkhand,2022-03-01,Monthly,11.26,11.69,42.78,Rural
+Delhi,2022-03-01,Monthly,11.74,5.69,35.52,Urban
+Delhi,2022-03-01,Monthly,10.58,10.71,40.84,Rural
+Uttar Pradesh,2022-03-01,Monthly,8.3,7.27,40.58,Urban
+Uttar Pradesh,2022-03-01,Monthly,8.25,12.07,43.1,Rural
+Maharashtra,2022-03-01,Monthly,7.83,6.37,37.7,Urban
+Maharashtra,2022-03-01,Monthly,8.1,11.55,42.48,Rural
+Tamil Nadu,2022-03-01,Monthly,8.21,6.8,36.43,Urban
+Tamil Nadu,2022-03-01,Monthly,4.07,12.58,42.4,Rural
+Karnataka,2022-03-01,Monthly,7.22,6.63,38.09,Urban
+Karnataka,2022-03-01,Monthly,3.84,11.61,40.78,Rural
+Gujarat,2022-03-01,Monthly,7.63,6.27,37.79,Urban
+Gujarat,2022-03-01,Monthly,2.53,12.9,43.3,Rural
+Kerala,2022-03-01,Monthly,11.82,6.41,37.56,Urban
+Kerala,2022-03-01,Monthly,7.59,11.78,41.26,Rural
+West Bengal,2022-03-01,Monthly,10.36,5.83,36.48,Urban
+West Bengal,2022-03-01,Monthly,6.62,11.72,44.24,Rural
+Haryana,2022-04-01,Monthly,21.22,5.08,35.89,Urban
+Haryana,2022-04-01,Monthly,17.61,9.95,41.02,Rural
+Rajasthan,2022-04-01,Monthly,16.62,5.3,37.15,Urban
+Rajasthan,2022-04-01,Monthly,14.57,11.26,42.78,Rural
+Bihar,2022-04-01,Monthly,13.52,6.46,38.4,Urban
+Bihar,2022-04-01,Monthly,11.18,11.06,41.66,Rural
+Jharkhand,2022-04-01,Monthly,16.34,5.82,40.84,Urban
+Jharkhand,2022-04-01,Monthly,14.16,10.72,40.28,Rural
+Delhi,2022-04-01,Monthly,14.08,6.05,36.46,Urban
+Delhi,2022-04-01,Monthly,9.99,11.55,42.48,Rural
+Uttar Pradesh,2022-04-01,Monthly,12.13,6.21,38.06,Urban
+Uttar Pradesh,2022-04-01,Monthly,9.12,11.85,42.52,Rural
+Maharashtra,2022-04-01,Monthly,7.88,6.09,36.38,Urban
+Maharashtra,2022-04-01,Monthly,5.03,12.54,42.83,Rural
+Tamil Nadu,2022-04-01,Monthly,8.04,7.39,40.1,Urban
+Tamil Nadu,2022-04-01,Monthly,5.58,12.0,40.42,Rural
+Karnataka,2022-04-01,Monthly,7.25,6.51,38.14,Urban
+Karnataka,2022-04-01,Monthly,3.43,11.65,39.45,Rural
+Gujarat,2022-04-01,Monthly,5.65,7.15,42.54,Urban
+Gujarat,2022-04-01,Monthly,2.23,12.98,42.42,Rural
+Kerala,2022-04-01,Monthly,11.78,5.77,38.81,Urban
+Kerala,2022-04-01,Monthly,8.07,10.38,40.04,Rural
+West Bengal,2022-04-01,Monthly,10.04,5.37,34.59,Urban
+West Bengal,2022-04-01,Monthly,6.42,11.48,40.4,Rural
+Haryana,2022-05-01,Monthly,21.44,6.05,39.29,Urban
+Haryana,2022-05-01,Monthly,19.45,10.17,41.65,Rural
+Rajasthan,2022-05-01,Monthly,17.36,5.77,38.16,Urban
+Rajasthan,2022-05-01,Monthly,13.53,10.63,40.42,Rural
+Bihar,2022-05-01,Monthly,15.3,5.64,36.96,Urban
+Bihar,2022-05-01,Monthly,11.17,11.52,43.12,Rural
+Jharkhand,2022-05-01,Monthly,13.55,6.15,39.16,Urban
+Jharkhand,2022-05-01,Monthly,10.05,11.46,43.18,Rural
+Delhi,2022-05-01,Monthly,12.75,6.62,38.01,Urban
+Delhi,2022-05-01,Monthly,10.32,10.91,39.85,Rural
+Uttar Pradesh,2022-05-01,Monthly,10.47,6.85,40.78,Urban
+Uttar Pradesh,2022-05-01,Monthly,5.64,12.62,42.19,Rural
+Maharashtra,2022-05-01,Monthly,10.53,6.47,40.7,Urban
+Maharashtra,2022-05-01,Monthly,6.9,11.41,40.57,Rural
+Tamil Nadu,2022-05-01,Monthly,7.0,6.21,36.98,Urban
+Tamil Nadu,2022-05-01,Monthly,6.49,12.12,42.85,Rural
+Karnataka,2022-05-01,Monthly,6.01,6.34,37.48,Urban
+Karnataka,2022-05-01,Monthly,5.56,12.67,43.42,Rural
+Gujarat,2022-05-01,Monthly,5.87,5.35,33.84,Urban
+Gujarat,2022-05-01,Monthly,5.36,11.39,41.05,Rural
+Kerala,2022-05-01,Monthly,13.71,6.46,39.85,Urban
+Kerala,2022-05-01,Monthly,8.68,11.44,41.45,Rural
+West Bengal,2022-05-01,Monthly,11.86,6.63,38.58,Urban
+West Bengal,2022-05-01,Monthly,8.49,11.22,39.9,Rural
+Haryana,2022-06-01,Monthly,20.59,4.34,34.18,Urban
+Haryana,2022-06-01,Monthly,16.89,10.62,42.45,Rural
+Rajasthan,2022-06-01,Monthly,16.82,5.93,40.88,Urban
+Rajasthan,2022-06-01,Monthly,13.68,10.65,42.11,Rural
+Bihar,2022-06-01,Monthly,15.24,6.14,35.55,Urban
+Bihar,2022-06-01,Monthly,11.56,11.85,44.7,Rural
+Jharkhand,2022-06-01,Monthly,15.44,5.99,37.87,Urban
+Jharkhand,2022-06-01,Monthly,10.77,11.31,41.83,Rural
+Delhi,2022-06-01,Monthly,12.15,6.01,37.76,Urban
+Delhi,2022-06-01,Monthly,12.64,11.42,41.52,Rural
+Uttar Pradesh,2022-06-01,Monthly,10.6,5.96,38.34,Urban
+Uttar Pradesh,2022-06-01,Monthly,7.42,12.21,41.97,Rural
+Maharashtra,2022-06-01,Monthly,8.86,7.06,40.03,Urban
+Maharashtra,2022-06-01,Monthly,7.5,12.37,41.56,Rural
+Tamil Nadu,2022-06-01,Monthly,7.68,5.95,36.8,Urban
+Tamil Nadu,2022-06-01,Monthly,7.88,11.73,42.88,Rural
+Karnataka,2022-06-01,Monthly,8.69,7.36,38.98,Urban
+Karnataka,2022-06-01,Monthly,2.71,11.88,41.25,Rural
+Gujarat,2022-06-01,Monthly,4.34,7.0,39.54,Urban
+Gujarat,2022-06-01,Monthly,4.43,12.83,45.19,Rural
+Kerala,2022-06-01,Monthly,11.25,6.69,38.13,Urban
+Kerala,2022-06-01,Monthly,8.19,11.58,40.7,Rural
+West Bengal,2022-06-01,Monthly,10.33,5.44,34.88,Urban
+West Bengal,2022-06-01,Monthly,8.66,11.31,42.25,Rural
+Haryana,2022-07-01,Monthly,20.21,5.94,37.97,Urban
+Haryana,2022-07-01,Monthly,16.01,10.27,40.39,Rural
+Rajasthan,2022-07-01,Monthly,15.99,5.68,38.81,Urban
+Rajasthan,2022-07-01,Monthly,13.59,11.39,43.29,Rural
+Bihar,2022-07-01,Monthly,14.85,5.74,37.81,Urban
+Bihar,2022-07-01,Monthly,11.72,11.49,43.54,Rural
+Jharkhand,2022-07-01,Monthly,12.82,6.15,37.21,Urban
+Jharkhand,2022-07-01,Monthly,10.49,11.56,42.38,Rural
+Delhi,2022-07-01,Monthly,13.48,6.85,40.09,Urban
+Delhi,2022-07-01,Monthly,8.57,11.03,40.29,Rural
+Uttar Pradesh,2022-07-01,Monthly,9.8,5.97,36.24,Urban
+Uttar Pradesh,2022-07-01,Monthly,6.88,11.24,40.64,Rural
+Maharashtra,2022-07-01,Monthly,9.4,7.36,38.25,Urban
+Maharashtra,2022-07-01,Monthly,5.39,11.7,41.21,Rural
+Tamil Nadu,2022-07-01,Monthly,7.98,7.39,38.6,Urban
+Tamil Nadu,2022-07-01,Monthly,3.87,12.46,42.94,Rural
+Karnataka,2022-07-01,Monthly,5.07,7.4,39.11,Urban
+Karnataka,2022-07-01,Monthly,2.96,11.52,41.64,Rural
+Gujarat,2022-07-01,Monthly,4.62,6.91,39.52,Urban
+Gujarat,2022-07-01,Monthly,1.88,12.18,41.99,Rural
+Kerala,2022-07-01,Monthly,10.68,6.13,39.06,Urban
+Kerala,2022-07-01,Monthly,7.3,11.99,41.88,Rural
+West Bengal,2022-07-01,Monthly,10.76,6.51,36.95,Urban
+West Bengal,2022-07-01,Monthly,5.64,12.17,44.39,Rural
+Haryana,2022-08-01,Monthly,21.16,6.17,36.97,Urban
+Haryana,2022-08-01,Monthly,17.45,9.75,40.13,Rural
+Rajasthan,2022-08-01,Monthly,16.26,6.18,39.53,Urban
+Rajasthan,2022-08-01,Monthly,12.55,11.27,42.79,Rural
+Bihar,2022-08-01,Monthly,12.58,6.1,36.73,Urban
+Bihar,2022-08-01,Monthly,12.44,11.85,44.07,Rural
+Jharkhand,2022-08-01,Monthly,13.42,6.11,39.07,Urban
+Jharkhand,2022-08-01,Monthly,10.03,10.47,40.41,Rural
+Delhi,2022-08-01,Monthly,12.17,6.54,38.23,Urban
+Delhi,2022-08-01,Monthly,9.5,11.6,42.01,Rural
+Uttar Pradesh,2022-08-01,Monthly,9.55,6.29,38.57,Urban
+Uttar Pradesh,2022-08-01,Monthly,7.11,11.65,42.65,Rural
+Maharashtra,2022-08-01,Monthly,7.46,6.24,37.01,Urban
+Maharashtra,2022-08-01,Monthly,3.26,13.01,43.55,Rural
+Tamil Nadu,2022-08-01,Monthly,7.59,7.02,40.91,Urban
+Tamil Nadu,2022-08-01,Monthly,7.43,11.56,41.31,Rural
+Karnataka,2022-08-01,Monthly,5.66,7.1,38.51,Urban
+Karnataka,2022-08-01,Monthly,3.07,12.97,44.32,Rural
+Gujarat,2022-08-01,Monthly,5.6,6.62,36.59,Urban
+Gujarat,2022-08-01,Monthly,2.25,11.67,40.74,Rural
+Kerala,2022-08-01,Monthly,13.44,5.59,37.55,Urban
+Kerala,2022-08-01,Monthly,6.83,11.81,41.57,Rural
+West Bengal,2022-08-01,Monthly,9.31,6.4,38.96,Urban
+West Bengal,2022-08-01,Monthly,6.17,11.14,40.34,Rural
+Haryana,2022-09-01,Monthly,17.99,5.93,36.17,Urban
+Haryana,2022-09-01,Monthly,16.86,10.77,43.11,Rural
+Rajasthan,2022-09-01,Monthly,15.55,5.89,35.31,Urban
+Rajasthan,2022-09-01,Monthly,11.99,11.38,42.59,Rural
+Bihar,2022-09-01,Monthly,12.21,5.63,35.7,Urban
+Bihar,2022-09-01,Monthly,11.02,10.92,42.69,Rural
+Jharkhand,2022-09-01,Monthly,11.32,6.0,36.87,Urban
+Jharkhand,2022-09-01,Monthly,8.0,10.62,39.52,Rural
+Delhi,2022-09-01,Monthly,11.19,5.98,36.18,Urban
+Delhi,2022-09-01,Monthly,9.36,10.72,39.7,Rural
+Uttar Pradesh,2022-09-01,Monthly,10.03,6.1,37.32,Urban
+Uttar Pradesh,2022-09-01,Monthly,7.28,11.84,41.19,Rural
+Maharashtra,2022-09-01,Monthly,7.17,6.68,37.44,Urban
+Maharashtra,2022-09-01,Monthly,4.15,12.22,43.18,Rural
+Tamil Nadu,2022-09-01,Monthly,6.35,6.89,37.86,Urban
+Tamil Nadu,2022-09-01,Monthly,2.27,12.82,43.18,Rural
+Karnataka,2022-09-01,Monthly,3.95,7.94,39.76,Urban
+Karnataka,2022-09-01,Monthly,3.6,12.69,43.79,Rural
+Gujarat,2022-09-01,Monthly,2.77,6.5,35.18,Urban
+Gujarat,2022-09-01,Monthly,1.2,11.92,40.28,Rural
+Kerala,2022-09-01,Monthly,10.48,5.85,35.77,Urban
+Kerala,2022-09-01,Monthly,8.56,11.29,40.04,Rural
+West Bengal,2022-09-01,Monthly,7.47,7.11,38.77,Urban
+West Bengal,2022-09-01,Monthly,5.92,11.74,43.01,Rural
+Haryana,2022-10-01,Monthly,19.71,5.61,36.67,Urban
+Haryana,2022-10-01,Monthly,15.87,10.81,42.38,Rural
+Rajasthan,2022-10-01,Monthly,13.26,6.15,35.93,Urban
+Rajasthan,2022-10-01,Monthly,11.49,11.5,43.37,Rural
+Bihar,2022-10-01,Monthly,11.24,6.43,39.4,Urban
+Bihar,2022-10-01,Monthly,10.26,11.53,40.68,Rural
+Jharkhand,2022-10-01,Monthly,10.92,6.29,37.44,Urban
+Jharkhand,2022-10-01,Monthly,7.79,12.22,42.15,Rural
+Delhi,2022-10-01,Monthly,10.05,5.54,38.54,Urban
+Delhi,2022-10-01,Monthly,7.64,11.12,41.18,Rural
+Uttar Pradesh,2022-10-01,Monthly,9.58,6.29,37.46,Urban
+Uttar Pradesh,2022-10-01,Monthly,5.07,10.65,38.77,Rural
+Maharashtra,2022-10-01,Monthly,7.24,5.78,34.79,Urban
+Maharashtra,2022-10-01,Monthly,2.85,13.17,44.27,Rural
+Tamil Nadu,2022-10-01,Monthly,5.17,6.84,39.91,Urban
+Tamil Nadu,2022-10-01,Monthly,4.0,11.78,39.61,Rural
+Karnataka,2022-10-01,Monthly,4.44,6.45,36.41,Urban
+Karnataka,2022-10-01,Monthly,2.29,12.18,40.91,Rural
+Gujarat,2022-10-01,Monthly,3.45,7.19,38.88,Urban
+Gujarat,2022-10-01,Monthly,1.2,12.2,40.99,Rural
+Kerala,2022-10-01,Monthly,9.89,7.26,41.04,Urban
+Kerala,2022-10-01,Monthly,7.46,13.03,46.28,Rural
+West Bengal,2022-10-01,Monthly,8.02,6.37,39.01,Urban
+West Bengal,2022-10-01,Monthly,4.1,11.99,40.89,Rural
+Haryana,2022-11-01,Monthly,18.11,6.24,38.16,Urban
+Haryana,2022-11-01,Monthly,16.35,10.16,41.41,Rural
+Rajasthan,2022-11-01,Monthly,15.25,5.65,39.11,Urban
+Rajasthan,2022-11-01,Monthly,10.76,11.49,41.9,Rural
+Bihar,2022-11-01,Monthly,13.6,6.42,38.38,Urban
+Bihar,2022-11-01,Monthly,9.77,10.91,40.64,Rural
+Jharkhand,2022-11-01,Monthly,11.72,5.61,37.9,Urban
+Jharkhand,2022-11-01,Monthly,8.36,11.37,41.73,Rural
+Delhi,2022-11-01,Monthly,10.13,6.14,38.68,Urban
+Delhi,2022-11-01,Monthly,5.71,11.9,41.13,Rural
+Uttar Pradesh,2022-11-01,Monthly,10.06,6.08,39.12,Urban
+Uttar Pradesh,2022-11-01,Monthly,5.04,12.04,42.03,Rural
+Maharashtra,2022-11-01,Monthly,6.59,6.43,36.57,Urban
+Maharashtra,2022-11-01,Monthly,3.56,12.13,42.89,Rural
+Tamil Nadu,2022-11-01,Monthly,5.22,5.81,33.89,Urban
+Tamil Nadu,2022-11-01,Monthly,2.12,11.84,40.12,Rural
+Karnataka,2022-11-01,Monthly,4.64,6.26,34.56,Urban
+Karnataka,2022-11-01,Monthly,1.2,12.11,42.38,Rural
+Gujarat,2022-11-01,Monthly,3.93,6.87,37.53,Urban
+Gujarat,2022-11-01,Monthly,1.2,11.69,41.27,Rural
+Kerala,2022-11-01,Monthly,7.48,6.43,37.07,Urban
+Kerala,2022-11-01,Monthly,5.53,11.97,42.59,Rural
+West Bengal,2022-11-01,Monthly,6.24,6.68,37.53,Urban
+West Bengal,2022-11-01,Monthly,4.76,12.47,44.47,Rural
+Haryana,2022-12-01,Monthly,18.41,5.9,38.59,Urban
+Haryana,2022-12-01,Monthly,15.04,9.85,39.33,Rural
+Rajasthan,2022-12-01,Monthly,13.01,5.49,35.36,Urban
+Rajasthan,2022-12-01,Monthly,10.14,11.67,42.53,Rural
+Bihar,2022-12-01,Monthly,11.79,5.56,37.56,Urban
+Bihar,2022-12-01,Monthly,9.34,11.78,42.25,Rural
+Jharkhand,2022-12-01,Monthly,11.1,6.06,39.53,Urban
+Jharkhand,2022-12-01,Monthly,7.62,12.42,42.71,Rural
+Delhi,2022-12-01,Monthly,11.13,5.55,37.89,Urban
+Delhi,2022-12-01,Monthly,5.46,11.74,41.84,Rural
+Uttar Pradesh,2022-12-01,Monthly,7.17,6.66,38.05,Urban
+Uttar Pradesh,2022-12-01,Monthly,6.53,12.17,41.85,Rural
+Maharashtra,2022-12-01,Monthly,6.2,7.02,37.78,Urban
+Maharashtra,2022-12-01,Monthly,2.21,13.59,45.87,Rural
+Tamil Nadu,2022-12-01,Monthly,6.21,7.47,38.74,Urban
+Tamil Nadu,2022-12-01,Monthly,3.76,11.82,39.24,Rural
+Karnataka,2022-12-01,Monthly,4.51,6.38,38.11,Urban
+Karnataka,2022-12-01,Monthly,2.57,11.92,40.67,Rural
+Gujarat,2022-12-01,Monthly,3.78,8.06,40.84,Urban
+Gujarat,2022-12-01,Monthly,1.24,12.24,41.75,Rural
+Kerala,2022-12-01,Monthly,10.5,6.14,37.46,Urban
+Kerala,2022-12-01,Monthly,7.46,11.33,40.84,Rural
+West Bengal,2022-12-01,Monthly,5.75,7.57,39.01,Urban
+West Bengal,2022-12-01,Monthly,5.38,12.15,43.84,Rural
+Haryana,2023-01-01,Monthly,19.26,5.45,36.54,Urban
+Haryana,2023-01-01,Monthly,16.95,9.92,41.8,Rural
+Rajasthan,2023-01-01,Monthly,13.25,6.01,35.88,Urban
+Rajasthan,2023-01-01,Monthly,14.07,10.6,43.69,Rural
+Bihar,2023-01-01,Monthly,14.86,5.74,39.35,Urban
+Bihar,2023-01-01,Monthly,10.07,11.87,43.29,Rural
+Jharkhand,2023-01-01,Monthly,10.96,5.74,38.87,Urban
+Jharkhand,2023-01-01,Monthly,9.25,11.81,43.36,Rural
+Delhi,2023-01-01,Monthly,10.55,6.93,39.28,Urban
+Delhi,2023-01-01,Monthly,9.64,12.02,42.96,Rural
+Uttar Pradesh,2023-01-01,Monthly,9.71,6.52,38.35,Urban
+Uttar Pradesh,2023-01-01,Monthly,5.74,10.93,39.83,Rural
+Maharashtra,2023-01-01,Monthly,6.39,7.23,38.31,Urban
+Maharashtra,2023-01-01,Monthly,3.75,12.84,43.16,Rural
+Tamil Nadu,2023-01-01,Monthly,6.05,6.76,38.84,Urban
+Tamil Nadu,2023-01-01,Monthly,4.85,11.74,42.6,Rural
+Karnataka,2023-01-01,Monthly,5.58,7.09,40.42,Urban
+Karnataka,2023-01-01,Monthly,2.99,12.0,42.47,Rural
+Gujarat,2023-01-01,Monthly,5.16,6.16,35.86,Urban
+Gujarat,2023-01-01,Monthly,2.88,12.18,42.19,Rural
+Kerala,2023-01-01,Monthly,10.29,6.37,37.86,Urban
+Kerala,2023-01-01,Monthly,7.62,11.25,40.56,Rural
+West Bengal,2023-01-01,Monthly,7.66,5.84,35.57,Urban
+West Bengal,2023-01-01,Monthly,6.83,11.34,42.23,Rural
+Haryana,2023-02-01,Monthly,18.01,6.35,37.78,Urban
+Haryana,2023-02-01,Monthly,16.59,11.04,43.61,Rural
+Rajasthan,2023-02-01,Monthly,15.92,6.0,35.95,Urban
+Rajasthan,2023-02-01,Monthly,12.13,11.04,42.94,Rural
+Bihar,2023-02-01,Monthly,14.19,6.14,38.48,Urban
+Bihar,2023-02-01,Monthly,11.54,10.72,41.25,Rural
+Jharkhand,2023-02-01,Monthly,14.87,6.04,39.52,Urban
+Jharkhand,2023-02-01,Monthly,10.83,10.43,40.54,Rural
+Delhi,2023-02-01,Monthly,12.94,6.1,35.39,Urban
+Delhi,2023-02-01,Monthly,8.62,11.47,41.33,Rural
+Uttar Pradesh,2023-02-01,Monthly,10.24,6.43,36.71,Urban
+Uttar Pradesh,2023-02-01,Monthly,6.82,11.06,39.77,Rural
+Maharashtra,2023-02-01,Monthly,8.92,7.16,40.46,Urban
+Maharashtra,2023-02-01,Monthly,3.19,12.61,42.39,Rural
+Tamil Nadu,2023-02-01,Monthly,7.8,6.89,39.13,Urban
+Tamil Nadu,2023-02-01,Monthly,4.02,11.07,40.74,Rural
+Karnataka,2023-02-01,Monthly,6.47,6.9,38.23,Urban
+Karnataka,2023-02-01,Monthly,1.73,13.28,42.62,Rural
+Gujarat,2023-02-01,Monthly,5.39,6.82,37.86,Urban
+Gujarat,2023-02-01,Monthly,4.64,11.55,40.11,Rural
+Kerala,2023-02-01,Monthly,9.62,6.27,37.13,Urban
+Kerala,2023-02-01,Monthly,9.08,12.25,44.35,Rural
+West Bengal,2023-02-01,Monthly,8.29,7.02,41.69,Urban
+West Bengal,2023-02-01,Monthly,5.17,11.58,38.99,Rural
+Haryana,2023-03-01,Monthly,21.47,5.64,41.58,Urban
+Haryana,2023-03-01,Monthly,19.1,10.42,41.76,Rural
+Rajasthan,2023-03-01,Monthly,14.29,6.73,40.15,Urban
+Rajasthan,2023-03-01,Monthly,13.16,10.84,42.62,Rural
+Bihar,2023-03-01,Monthly,14.06,5.35,37.25,Urban
+Bihar,2023-03-01,Monthly,12.75,11.12,43.44,Rural
+Jharkhand,2023-03-01,Monthly,14.18,6.16,37.55,Urban
+Jharkhand,2023-03-01,Monthly,10.21,11.23,40.32,Rural
+Delhi,2023-03-01,Monthly,12.43,6.75,40.98,Urban
+Delhi,2023-03-01,Monthly,8.58,12.15,43.49,Rural
+Uttar Pradesh,2023-03-01,Monthly,11.1,6.4,39.74,Urban
+Uttar Pradesh,2023-03-01,Monthly,7.26,11.06,41.39,Rural
+Maharashtra,2023-03-01,Monthly,7.81,6.99,39.95,Urban
+Maharashtra,2023-03-01,Monthly,3.72,11.94,39.32,Rural
+Tamil Nadu,2023-03-01,Monthly,7.6,6.31,36.98,Urban
+Tamil Nadu,2023-03-01,Monthly,3.17,12.58,43.78,Rural
+Karnataka,2023-03-01,Monthly,8.3,7.04,38.03,Urban
+Karnataka,2023-03-01,Monthly,4.18,12.59,42.93,Rural
+Gujarat,2023-03-01,Monthly,6.69,6.65,38.47,Urban
+Gujarat,2023-03-01,Monthly,5.21,11.46,40.29,Rural
+Kerala,2023-03-01,Monthly,11.22,6.27,38.55,Urban
+Kerala,2023-03-01,Monthly,8.65,10.79,41.4,Rural
+West Bengal,2023-03-01,Monthly,9.41,5.56,36.3,Urban
+West Bengal,2023-03-01,Monthly,6.65,12.05,42.38,Rural
+Haryana,2023-04-01,Monthly,21.54,4.68,35.05,Urban
+Haryana,2023-04-01,Monthly,20.18,9.81,40.08,Rural
+Rajasthan,2023-04-01,Monthly,15.86,5.78,38.07,Urban
+Rajasthan,2023-04-01,Monthly,14.33,10.6,41.86,Rural
+Bihar,2023-04-01,Monthly,14.06,5.76,38.35,Urban
+Bihar,2023-04-01,Monthly,12.78,12.4,45.59,Rural
+Jharkhand,2023-04-01,Monthly,15.1,5.34,37.82,Urban
+Jharkhand,2023-04-01,Monthly,9.96,11.49,43.57,Rural
+Delhi,2023-04-01,Monthly,12.24,5.83,37.7,Urban
+Delhi,2023-04-01,Monthly,8.76,11.07,41.57,Rural
+Uttar Pradesh,2023-04-01,Monthly,10.0,6.39,36.78,Urban
+Uttar Pradesh,2023-04-01,Monthly,7.66,11.67,41.38,Rural
+Maharashtra,2023-04-01,Monthly,8.46,6.61,37.53,Urban
+Maharashtra,2023-04-01,Monthly,6.45,11.66,41.43,Rural
+Tamil Nadu,2023-04-01,Monthly,7.35,6.64,36.66,Urban
+Tamil Nadu,2023-04-01,Monthly,5.8,12.06,42.33,Rural
+Karnataka,2023-04-01,Monthly,7.36,7.1,38.99,Urban
+Karnataka,2023-04-01,Monthly,5.41,12.26,41.5,Rural
+Gujarat,2023-04-01,Monthly,6.76,6.9,38.9,Urban
+Gujarat,2023-04-01,Monthly,3.88,11.94,40.55,Rural
+Kerala,2023-04-01,Monthly,14.84,5.99,37.39,Urban
+Kerala,2023-04-01,Monthly,8.32,11.79,40.92,Rural
+West Bengal,2023-04-01,Monthly,9.17,5.79,37.24,Urban
+West Bengal,2023-04-01,Monthly,6.18,11.22,39.09,Rural
+Haryana,2023-05-01,Monthly,24.18,4.73,37.4,Urban
+Haryana,2023-05-01,Monthly,19.19,10.29,40.56,Rural
+Rajasthan,2023-05-01,Monthly,16.49,5.73,37.0,Urban
+Rajasthan,2023-05-01,Monthly,14.73,10.39,41.31,Rural
+Bihar,2023-05-01,Monthly,15.18,5.87,36.04,Urban
+Bihar,2023-05-01,Monthly,10.53,11.27,40.98,Rural
+Jharkhand,2023-05-01,Monthly,14.83,6.18,38.84,Urban
+Jharkhand,2023-05-01,Monthly,12.89,11.4,43.04,Rural
+Delhi,2023-05-01,Monthly,14.22,6.13,39.08,Urban
+Delhi,2023-05-01,Monthly,8.82,11.76,42.28,Rural
+Uttar Pradesh,2023-05-01,Monthly,12.2,5.7,36.55,Urban
+Uttar Pradesh,2023-05-01,Monthly,8.61,10.73,41.54,Rural
+Maharashtra,2023-05-01,Monthly,9.21,5.66,35.17,Urban
+Maharashtra,2023-05-01,Monthly,7.39,11.91,44.39,Rural
+Tamil Nadu,2023-05-01,Monthly,8.04,7.18,38.01,Urban
+Tamil Nadu,2023-05-01,Monthly,4.96,12.21,40.93,Rural
+Karnataka,2023-05-01,Monthly,7.09,6.28,39.03,Urban
+Karnataka,2023-05-01,Monthly,4.41,10.86,39.16,Rural
+Gujarat,2023-05-01,Monthly,7.62,6.45,37.88,Urban
+Gujarat,2023-05-01,Monthly,2.98,12.13,41.32,Rural
+Kerala,2023-05-01,Monthly,12.98,5.26,34.01,Urban
+Kerala,2023-05-01,Monthly,9.18,11.45,41.5,Rural
+West Bengal,2023-05-01,Monthly,10.39,6.11,37.49,Urban
+West Bengal,2023-05-01,Monthly,6.93,11.85,43.37,Rural
+Haryana,2023-06-01,Monthly,20.84,6.22,38.23,Urban
+Haryana,2023-06-01,Monthly,17.68,11.07,43.09,Rural
+Rajasthan,2023-06-01,Monthly,16.54,5.77,37.63,Urban
+Rajasthan,2023-06-01,Monthly,13.43,11.23,42.93,Rural
+Bihar,2023-06-01,Monthly,15.47,5.41,36.26,Urban
+Bihar,2023-06-01,Monthly,14.67,10.32,41.38,Rural
+Jharkhand,2023-06-01,Monthly,15.89,6.25,38.37,Urban
+Jharkhand,2023-06-01,Monthly,11.26,10.9,41.17,Rural
+Delhi,2023-06-01,Monthly,11.49,6.38,37.82,Urban
+Delhi,2023-06-01,Monthly,12.15,10.19,41.78,Rural
+Uttar Pradesh,2023-06-01,Monthly,10.71,7.34,42.06,Urban
+Uttar Pradesh,2023-06-01,Monthly,7.02,11.61,42.54,Rural
+Maharashtra,2023-06-01,Monthly,7.12,6.55,37.43,Urban
+Maharashtra,2023-06-01,Monthly,3.65,11.54,39.93,Rural
+Tamil Nadu,2023-06-01,Monthly,7.76,6.24,38.54,Urban
+Tamil Nadu,2023-06-01,Monthly,6.1,11.81,39.87,Rural
+Karnataka,2023-06-01,Monthly,5.43,6.59,36.31,Urban
+Karnataka,2023-06-01,Monthly,6.24,12.04,42.12,Rural
+Gujarat,2023-06-01,Monthly,6.53,6.21,36.41,Urban
+Gujarat,2023-06-01,Monthly,2.28,11.79,39.73,Rural
+Kerala,2023-06-01,Monthly,10.48,5.99,38.43,Urban
+Kerala,2023-06-01,Monthly,9.14,11.65,40.92,Rural
+West Bengal,2023-06-01,Monthly,10.27,6.43,39.8,Urban
+West Bengal,2023-06-01,Monthly,7.07,11.06,40.18,Rural
+Haryana,2023-07-01,Monthly,20.11,5.1,36.86,Urban
+Haryana,2023-07-01,Monthly,15.95,9.25,38.14,Rural
+Rajasthan,2023-07-01,Monthly,16.79,5.07,35.55,Urban
+Rajasthan,2023-07-01,Monthly,15.17,10.47,40.7,Rural
+Bihar,2023-07-01,Monthly,15.41,5.64,38.94,Urban
+Bihar,2023-07-01,Monthly,11.55,11.26,39.22,Rural
+Jharkhand,2023-07-01,Monthly,12.05,5.64,36.38,Urban
+Jharkhand,2023-07-01,Monthly,9.25,12.74,43.68,Rural
+Delhi,2023-07-01,Monthly,11.98,5.15,35.97,Urban
+Delhi,2023-07-01,Monthly,9.33,10.97,41.18,Rural
+Uttar Pradesh,2023-07-01,Monthly,10.54,6.58,38.54,Urban
+Uttar Pradesh,2023-07-01,Monthly,7.05,11.39,40.0,Rural
+Maharashtra,2023-07-01,Monthly,8.11,7.04,39.28,Urban
+Maharashtra,2023-07-01,Monthly,3.64,11.15,39.5,Rural
+Tamil Nadu,2023-07-01,Monthly,6.54,6.97,39.08,Urban
+Tamil Nadu,2023-07-01,Monthly,6.01,11.98,42.24,Rural
+Karnataka,2023-07-01,Monthly,8.12,6.68,38.65,Urban
+Karnataka,2023-07-01,Monthly,5.53,11.75,41.82,Rural
+Gujarat,2023-07-01,Monthly,5.08,7.37,39.0,Urban
+Gujarat,2023-07-01,Monthly,3.04,12.0,43.61,Rural
+Kerala,2023-07-01,Monthly,11.14,6.06,37.89,Urban
+Kerala,2023-07-01,Monthly,10.92,10.96,41.55,Rural
+West Bengal,2023-07-01,Monthly,9.43,5.67,34.95,Urban
+West Bengal,2023-07-01,Monthly,7.58,11.0,40.71,Rural
+Haryana,2023-08-01,Monthly,21.14,6.09,39.96,Urban
+Haryana,2023-08-01,Monthly,16.3,10.09,41.29,Rural
+Rajasthan,2023-08-01,Monthly,14.31,5.63,36.38,Urban
+Rajasthan,2023-08-01,Monthly,11.36,10.53,39.3,Rural
+Bihar,2023-08-01,Monthly,14.26,6.28,40.5,Urban
+Bihar,2023-08-01,Monthly,11.43,11.1,42.12,Rural
+Jharkhand,2023-08-01,Monthly,13.92,6.43,39.11,Urban
+Jharkhand,2023-08-01,Monthly,9.92,10.63,41.11,Rural
+Delhi,2023-08-01,Monthly,10.91,5.79,37.02,Urban
+Delhi,2023-08-01,Monthly,9.38,11.49,43.44,Rural
+Uttar Pradesh,2023-08-01,Monthly,9.91,6.04,36.4,Urban
+Uttar Pradesh,2023-08-01,Monthly,5.94,11.77,42.55,Rural
+Maharashtra,2023-08-01,Monthly,8.51,6.22,37.58,Urban
+Maharashtra,2023-08-01,Monthly,3.12,12.53,42.03,Rural
+Tamil Nadu,2023-08-01,Monthly,7.3,7.68,41.31,Urban
+Tamil Nadu,2023-08-01,Monthly,3.76,12.05,41.17,Rural
+Karnataka,2023-08-01,Monthly,5.18,7.18,39.7,Urban
+Karnataka,2023-08-01,Monthly,3.48,12.96,42.68,Rural
+Gujarat,2023-08-01,Monthly,5.49,7.22,37.78,Urban
+Gujarat,2023-08-01,Monthly,3.46,11.92,41.17,Rural
+Kerala,2023-08-01,Monthly,10.71,5.97,38.49,Urban
+Kerala,2023-08-01,Monthly,5.9,11.04,40.32,Rural
+West Bengal,2023-08-01,Monthly,7.99,6.65,38.9,Urban
+West Bengal,2023-08-01,Monthly,6.02,11.06,39.81,Rural
+Haryana,2023-09-01,Monthly,19.65,5.6,38.84,Urban
+Haryana,2023-09-01,Monthly,16.28,11.28,44.95,Rural
+Rajasthan,2023-09-01,Monthly,13.94,6.11,37.69,Urban
+Rajasthan,2023-09-01,Monthly,11.63,10.52,41.6,Rural
+Bihar,2023-09-01,Monthly,12.24,6.15,37.73,Urban
+Bihar,2023-09-01,Monthly,9.78,11.22,41.38,Rural
+Jharkhand,2023-09-01,Monthly,13.38,6.28,37.8,Urban
+Jharkhand,2023-09-01,Monthly,8.9,11.75,42.51,Rural
+Delhi,2023-09-01,Monthly,12.05,6.64,39.02,Urban
+Delhi,2023-09-01,Monthly,8.09,11.96,42.02,Rural
+Uttar Pradesh,2023-09-01,Monthly,8.18,6.43,37.01,Urban
+Uttar Pradesh,2023-09-01,Monthly,6.46,11.32,40.41,Rural
+Maharashtra,2023-09-01,Monthly,6.6,5.99,34.63,Urban
+Maharashtra,2023-09-01,Monthly,3.63,12.47,41.41,Rural
+Tamil Nadu,2023-09-01,Monthly,4.96,5.63,36.71,Urban
+Tamil Nadu,2023-09-01,Monthly,2.87,11.78,41.06,Rural
+Karnataka,2023-09-01,Monthly,6.62,6.9,39.24,Urban
+Karnataka,2023-09-01,Monthly,2.09,12.68,43.19,Rural
+Gujarat,2023-09-01,Monthly,3.7,6.23,35.38,Urban
+Gujarat,2023-09-01,Monthly,2.53,13.2,45.06,Rural
+Kerala,2023-09-01,Monthly,8.96,6.37,36.17,Urban
+Kerala,2023-09-01,Monthly,4.96,12.4,42.48,Rural
+West Bengal,2023-09-01,Monthly,8.48,6.65,37.62,Urban
+West Bengal,2023-09-01,Monthly,5.29,12.15,40.48,Rural
+Haryana,2023-10-01,Monthly,18.1,5.16,39.11,Urban
+Haryana,2023-10-01,Monthly,16.99,10.93,43.85,Rural
+Rajasthan,2023-10-01,Monthly,14.8,5.97,38.79,Urban
+Rajasthan,2023-10-01,Monthly,11.89,10.48,40.44,Rural
+Bihar,2023-10-01,Monthly,14.03,6.11,39.41,Urban
+Bihar,2023-10-01,Monthly,9.08,11.35,40.68,Rural
+Jharkhand,2023-10-01,Monthly,10.79,6.7,38.49,Urban
+Jharkhand,2023-10-01,Monthly,8.89,11.69,43.17,Rural
+Delhi,2023-10-01,Monthly,10.35,6.49,36.48,Urban
+Delhi,2023-10-01,Monthly,6.84,11.76,42.17,Rural
+Uttar Pradesh,2023-10-01,Monthly,7.23,6.93,37.04,Urban
+Uttar Pradesh,2023-10-01,Monthly,5.71,11.46,40.14,Rural
+Maharashtra,2023-10-01,Monthly,6.03,7.7,43.13,Urban
+Maharashtra,2023-10-01,Monthly,2.87,12.11,43.78,Rural
+Tamil Nadu,2023-10-01,Monthly,5.89,7.18,40.94,Urban
+Tamil Nadu,2023-10-01,Monthly,1.2,12.68,41.06,Rural
+Karnataka,2023-10-01,Monthly,5.3,6.28,36.69,Urban
+Karnataka,2023-10-01,Monthly,1.37,12.95,42.19,Rural
+Gujarat,2023-10-01,Monthly,5.25,6.4,38.63,Urban
+Gujarat,2023-10-01,Monthly,1.2,12.11,42.45,Rural
+Kerala,2023-10-01,Monthly,9.04,6.15,38.41,Urban
+Kerala,2023-10-01,Monthly,5.26,11.97,41.51,Rural
+West Bengal,2023-10-01,Monthly,8.66,6.68,38.86,Urban
+West Bengal,2023-10-01,Monthly,3.77,11.38,40.04,Rural
+Haryana,2023-11-01,Monthly,18.75,5.12,38.45,Urban
+Haryana,2023-11-01,Monthly,14.54,11.17,43.46,Rural
+Rajasthan,2023-11-01,Monthly,12.44,6.8,41.48,Urban
+Rajasthan,2023-11-01,Monthly,11.52,11.09,42.25,Rural
+Bihar,2023-11-01,Monthly,11.8,7.15,41.13,Urban
+Bihar,2023-11-01,Monthly,10.6,11.05,42.51,Rural
+Jharkhand,2023-11-01,Monthly,13.11,6.08,36.69,Urban
+Jharkhand,2023-11-01,Monthly,7.0,10.88,38.59,Rural
+Delhi,2023-11-01,Monthly,9.51,6.12,34.97,Urban
+Delhi,2023-11-01,Monthly,9.83,11.74,43.73,Rural
+Uttar Pradesh,2023-11-01,Monthly,8.21,7.15,39.28,Urban
+Uttar Pradesh,2023-11-01,Monthly,4.92,12.0,41.7,Rural
+Maharashtra,2023-11-01,Monthly,6.61,6.57,37.75,Urban
+Maharashtra,2023-11-01,Monthly,4.62,12.6,43.46,Rural
+Tamil Nadu,2023-11-01,Monthly,7.49,7.05,37.37,Urban
+Tamil Nadu,2023-11-01,Monthly,3.3,13.09,46.56,Rural
+Karnataka,2023-11-01,Monthly,3.94,7.09,38.58,Urban
+Karnataka,2023-11-01,Monthly,3.95,12.03,40.65,Rural
+Gujarat,2023-11-01,Monthly,5.18,6.6,39.01,Urban
+Gujarat,2023-11-01,Monthly,2.55,12.93,43.49,Rural
+Kerala,2023-11-01,Monthly,9.32,6.48,38.29,Urban
+Kerala,2023-11-01,Monthly,6.9,11.35,41.7,Rural
+West Bengal,2023-11-01,Monthly,6.15,6.56,36.82,Urban
+West Bengal,2023-11-01,Monthly,4.37,12.22,41.97,Rural
+Haryana,2023-12-01,Monthly,17.8,6.09,40.15,Urban
+Haryana,2023-12-01,Monthly,15.11,10.15,42.37,Rural
+Rajasthan,2023-12-01,Monthly,13.32,5.8,39.42,Urban
+Rajasthan,2023-12-01,Monthly,12.52,11.4,43.92,Rural
+Bihar,2023-12-01,Monthly,13.11,6.29,39.63,Urban
+Bihar,2023-12-01,Monthly,10.84,10.7,40.64,Rural
+Jharkhand,2023-12-01,Monthly,11.01,6.82,38.46,Urban
+Jharkhand,2023-12-01,Monthly,8.79,10.5,39.74,Rural
+Delhi,2023-12-01,Monthly,11.02,6.93,40.72,Urban
+Delhi,2023-12-01,Monthly,7.26,11.82,42.8,Rural
+Uttar Pradesh,2023-12-01,Monthly,7.97,6.79,36.51,Urban
+Uttar Pradesh,2023-12-01,Monthly,2.69,12.35,42.85,Rural
+Maharashtra,2023-12-01,Monthly,5.74,6.91,40.49,Urban
+Maharashtra,2023-12-01,Monthly,2.54,12.27,41.45,Rural
+Tamil Nadu,2023-12-01,Monthly,5.3,6.02,35.59,Urban
+Tamil Nadu,2023-12-01,Monthly,4.3,12.15,41.76,Rural
+Karnataka,2023-12-01,Monthly,4.6,7.2,36.96,Urban
+Karnataka,2023-12-01,Monthly,1.78,12.46,40.98,Rural
+Gujarat,2023-12-01,Monthly,3.29,6.72,37.06,Urban
+Gujarat,2023-12-01,Monthly,1.2,13.19,42.04,Rural
+Kerala,2023-12-01,Monthly,9.66,5.94,34.38,Urban
+Kerala,2023-12-01,Monthly,6.43,11.8,41.72,Rural
+West Bengal,2023-12-01,Monthly,7.46,6.79,37.87,Urban
+West Bengal,2023-12-01,Monthly,3.99,12.65,40.23,Rural
